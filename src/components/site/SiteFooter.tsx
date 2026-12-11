@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/logo";
+import { chromeExtension } from "@/content/chrome-extension";
 import { FEATURES, featureHref } from "@/content/features";
-import { ACCOUNT_LINKS, CONTACT, TOOL_NAV } from "@/lib/site";
+import { SOLUTIONS, solutionHref } from "@/content/solutions";
+import { ACCOUNT_LINKS, CONTACT, SUPPORT_NAV, TOOL_NAV } from "@/lib/site";
 
 export function SiteFooter() {
   const contactLines = [
@@ -12,7 +14,7 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-slate-200 bg-slate-50 text-sm text-slate-600 print:hidden">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-8">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <Link href="/" aria-label="Next Invoice, trang chủ">
             <Logo size="sm" />
@@ -49,11 +51,19 @@ export function SiteFooter() {
           )}
         </div>
 
-        <FooterColumn title="Sản phẩm" links={FEATURES.map((f) => ({ href: featureHref(f.slug), label: f.navLabel }))} />
+        <FooterColumn
+          title="Sản phẩm"
+          links={[
+            ...FEATURES.map((f) => ({ href: featureHref(f.slug), label: f.navLabel })),
+            { href: "/tien-ich-chrome", label: chromeExtension.navLabel },
+          ]}
+        />
+        <FooterColumn title="Giải pháp" links={SOLUTIONS.map((s) => ({ href: solutionHref(s.slug), label: s.navLabel }))} />
         <FooterColumn title="Công cụ miễn phí" links={TOOL_NAV} />
         <FooterColumn
-          title="Tài khoản"
+          title="Hỗ trợ"
           links={[
+            ...SUPPORT_NAV,
             { href: ACCOUNT_LINKS.register, label: "Đăng ký dùng thử", external: true },
             { href: ACCOUNT_LINKS.login, label: "Đăng nhập", external: true },
           ]}

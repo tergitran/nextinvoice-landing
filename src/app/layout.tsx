@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { SITE_URL } from "@/lib/site";
+import { RevealObserver } from "@/components/site/RevealObserver";
 import "./globals.css";
 
 const inter = Inter({
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-screen bg-white font-sans text-slate-900 selection:bg-blue-600 selection:text-white">
         {children}
+        <RevealObserver />
       </body>
     </html>
   );

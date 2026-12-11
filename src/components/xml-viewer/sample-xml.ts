@@ -11,30 +11,30 @@ export const SAMPLE_INVOICE_XML = `<?xml version="1.0" encoding="UTF-8"?>
       <DVTTe>VND</DVTTe>
       <TGia>1</TGia>
       <HTTToan>Chuyển khoản</HTTToan>
-      <MSTTCGP>0102345678</MSTTCGP>
+      <MSTTCGP>0300000001</MSTTCGP>
     </TTChung>
     <NDHDon>
       <NBan>
-        <Ten>CÔNG TY CỔ PHẦN CÔNG NGHỆ NEXT INVOICE</Ten>
-        <MST>0102345678</MST>
-        <DChi>Tòa nhà Landmark 72, Đường Phạm Hùng, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội</DChi>
-        <SDThoai>024.7300.8888</SDThoai>
-        <STKNHang>19034567890123</STKNHang>
-        <TNHang>Ngân hàng TMCP Kỹ Thương Việt Nam (Techcombank)</TNHang>
+        <Ten>CÔNG TY TNHH DỮ LIỆU MẪU AN PHÁT</Ten>
+        <MST>0300000001</MST>
+        <DChi>Địa chỉ mẫu, không có thật</DChi>
+        <SDThoai>0000000000</SDThoai>
+        <STKNHang>0000000000</STKNHang>
+        <TNHang>Ngân hàng mẫu</TNHang>
       </NBan>
       <NMua>
-        <Ten>CÔNG TY TNHH GIẢI PHÁP SỐ TOÀN CẦU</Ten>
-        <MST>0301234567</MST>
-        <HVTNMHang>Nguyễn Văn Hoàng</HVTNMHang>
-        <DChi>Số 123 Đường Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</DChi>
-        <SDThoai>0903.123.456</SDThoai>
-        <STKNHang>0071001234567</STKNHang>
-        <TNHang>Ngân hàng Ngoại Thương (Vietcombank)</TNHang>
+        <Ten>CÔNG TY CỔ PHẦN DỮ LIỆU MẪU BÌNH MINH</Ten>
+        <MST>0300000002</MST>
+        <HVTNMHang>Người mua mẫu</HVTNMHang>
+        <DChi>Địa chỉ mẫu, không có thật</DChi>
+        <SDThoai>0000000000</SDThoai>
+        <STKNHang>0000000000</STKNHang>
+        <TNHang>Ngân hàng mẫu</TNHang>
       </NMua>
       <DSHHDVu>
         <HHDVu>
           <STT>1</STT>
-          <THHDVu>Phần mềm Quản lý &amp; Tự động Đồng bộ Hóa đơn Next Invoice (Gói Doanh nghiệp 1 năm)</THHDVu>
+          <THHDVu>Phần mềm Quản lý &amp; Tự động Đồng bộ Hóa đơn Dịch vụ phần mềm (dữ liệu mẫu)</THHDVu>
           <DVTinh>Gói</DVTinh>
           <SLuong>1</SLuong>
           <DGia>2400000</DGia>
@@ -72,7 +72,7 @@ export const SAMPLE_INVOICE_XML = `<?xml version="1.0" encoding="UTF-8"?>
   <DSCKS>
     <NBan>
       <SigningTime>2026-10-10 14:30:00</SigningTime>
-      <X509SubjectName>CN=CÔNG TY CỔ PHẦN CÔNG NGHỆ NEXT INVOICE, OID.0.9.2342.19200300.100.1.1=MST:0106713804</X509SubjectName>
+      <X509SubjectName>CN=CÔNG TY TNHH DỮ LIỆU MẪU AN PHÁT, OID.0.9.2342.19200300.100.1.1=MST:0300000001</X509SubjectName>
     </NBan>
   </DSCKS>
 </HDon>`;

@@ -33,6 +33,54 @@ body {
   color: #0f172a;
 }
 
+/* Soft brand backgrounds: warm peach on the left fading to light blue on the right */
+.bg-soft-hero {
+  background:
+    radial-gradient(55% 90% at 0% 0%, #fff1eb 0%, rgb(255 241 235 / 0) 70%),
+    radial-gradient(55% 90% at 100% 0%, #e7eeff 0%, rgb(231 238 255 / 0) 70%),
+    #ffffff;
+}
+
+.bg-soft-band {
+  background: linear-gradient(100deg, #fde9e1 0%, #fbf3f0 32%, #f0f4ff 66%, #dce6ff 100%);
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes menu-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Motion only for people who have not asked to reduce it. Scroll reveal also needs scripts, so content never stays hidden. */
+@media (prefers-reduced-motion: no-preference) {
+  .anim-fade-up {
+    animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--delay, 0ms);
+  }
+
+  .anim-menu-in {
+    animation: menu-in 0.18s ease-out both;
+  }
+
+  @media (scripting: enabled) {
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--delay, 0ms);
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
 /* Subtle SaaS background gradients */
 .gradient-hero {
   background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.06) 0%, rgba(248, 250, 252, 0) 70%);

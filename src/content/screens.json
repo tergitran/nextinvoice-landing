@@ -30,5 +30,21 @@
   "tax-status": {
     "width": 2380,
     "height": 1420
+  },
+  "sales-list": {
+    "width": 2380,
+    "height": 1400
+  },
+  "account-switcher": {
+    "width": 1520,
+    "height": 660
+  },
+  "ext-toolbar": {
+    "width": 1174,
+    "height": 589
+  },
+  "ext-captcha": {
+    "width": 574,
+    "height": 593
   }
 }

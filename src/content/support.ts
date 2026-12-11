@@ -1,0 +1,135 @@
+/** Copy for the FAQ and data-security pages. Each answer is checked against the product code. */
+
+export type Faq = { q: string; a: string; link?: { href: string; label: string } };
+export type FaqGroup = { title: string; items: Faq[] };
+
+export const FAQ_GROUPS: FaqGroup[] = [
+  {
+    title: "Bắt đầu sử dụng",
+    items: [
+      {
+        q: "Cần chuẩn bị gì để kết nối một mã số thuế?",
+        a: "Mã số thuế và mật khẩu tài khoản tra cứu của doanh nghiệp trên hoadondientu.gdt.gov.vn, là tài khoản bạn vẫn dùng để tra cứu hóa đơn trên Cổng Thuế.",
+      },
+      {
+        q: "Tài khoản mới có được dùng thử không?",
+        a: "Có. Tài khoản mới được tặng sẵn hạn mức hóa đơn để bạn đồng bộ thử với dữ liệu thật của doanh nghiệp.",
+      },
+      {
+        q: "Có giới hạn số mã số thuế trong một tài khoản không?",
+        a: "Không. Bạn thêm bao nhiêu mã số thuế cũng được. Hạn mức hóa đơn dùng chung cho tất cả.",
+        link: { href: "/tinh-nang/quan-ly-nhieu-ma-so-thue", label: "Quản lý nhiều mã số thuế" },
+      },
+      {
+        q: "Có phải cài phần mềm không?",
+        a: "Không. Next Invoice chạy trên trình duyệt. Tiện ích Chrome là tùy chọn, dành cho ai muốn thao tác ngay trên trang Cổng Thuế.",
+        link: { href: "/tien-ich-chrome", label: "Tiện ích Chrome" },
+      },
+    ],
+  },
+  {
+    title: "Đồng bộ hóa đơn",
+    items: [
+      {
+        q: "Bao lâu thì hóa đơn mới xuất hiện trên Next Invoice?",
+        a: "Mỗi đêm hệ thống tự đồng bộ hóa đơn phát sinh từ đầu ngày hôm trước. Nếu cần sớm hơn, bạn bấm đồng bộ và chọn khoảng ngày bất kỳ.",
+        link: { href: "/tinh-nang/dong-bo-hoa-don", label: "Đồng bộ hóa đơn" },
+      },
+      {
+        q: "Hóa đơn khởi tạo từ máy tính tiền có được đồng bộ không?",
+        a: "Có, cả chiều mua vào và bán ra. Khi đồng bộ, bạn đánh dấu chọn loại hóa đơn này cùng với hóa đơn điện tử thường.",
+      },
+      {
+        q: "Tôi đổi mật khẩu trên Cổng Thuế thì sao?",
+        a: "Hệ thống không đăng nhập được bằng mật khẩu cũ nên sẽ đánh dấu mã số thuế đó cần đăng nhập lại và tạm dừng lịch tự động. Bạn cập nhật mật khẩu mới là dùng tiếp được.",
+      },
+      {
+        q: "Next Invoice có lập, sửa hay hủy hóa đơn trên Cổng Thuế không?",
+        a: "Không. Next Invoice chỉ dùng các chức năng tra cứu danh sách, xem chi tiết và tải file XML của hóa đơn. Hệ thống không lập, ký, gửi, điều chỉnh hay hủy hóa đơn, và không nộp tờ khai thuế.",
+        link: { href: "/bao-mat-du-lieu", label: "Bảo mật dữ liệu" },
+      },
+    ],
+  },
+  {
+    title: "Hạn mức hóa đơn",
+    items: [
+      {
+        q: "Hạn mức được tính thế nào?",
+        a: "Mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức. Đồng bộ lại khoảng ngày cũ không trừ thêm cho hóa đơn đã có. Lượt đồng bộ bị lỗi giữa chừng không lưu hóa đơn nào và không trừ hạn mức.",
+      },
+      {
+        q: "Hết hạn mức thì chuyện gì xảy ra?",
+        a: "Lượt đồng bộ cần nhiều hạn mức hơn số dư sẽ không chạy, và lịch tự động của mã số thuế đó tạm dừng. Hóa đơn đã lưu vẫn xem, lọc và xuất được bình thường.",
+      },
+    ],
+  },
+  {
+    title: "File gốc và bảng kê",
+    items: [
+      {
+        q: "Vì sao một số hóa đơn không có file XML?",
+        a: "Cổng Thuế không lưu hồ sơ gốc của một số hóa đơn, thường là hóa đơn máy tính tiền, xăng dầu, viễn thông và điện. Next Invoice ghi lại lý do Cổng Thuế trả về để bạn biết cần lấy file ở trang của người bán.",
+        link: { href: "/tinh-nang/tai-hoa-don-goc", label: "Tải XML và PDF gốc" },
+      },
+      {
+        q: "Vì sao có hóa đơn không tải được PDF gốc?",
+        a: "PDF gốc được lấy từ trang tra cứu của nhà cung cấp hóa đơn điện tử. Nếu nhà cung cấp chưa được hỗ trợ, hoặc trang tra cứu của họ thay đổi hay tạm ngừng, file đó sẽ không tải được. Kết quả tải hàng loạt ghi rõ từng trường hợp.",
+      },
+      {
+        q: "File Excel có nhập thẳng vào phần mềm kế toán được không?",
+        a: "Next Invoice chưa có mẫu nhập liệu riêng cho từng phần mềm kế toán. File xuất ra gồm danh sách hóa đơn theo cột của Cổng Thuế và bảng kê chi tiết đến từng dòng hàng hóa, số tiền giữ dạng số. Bạn có thể ghép các cột này vào mẫu nhập liệu của phần mềm đang dùng.",
+        link: { href: "/tinh-nang/xuat-bang-ke-excel", label: "Xuất bảng kê Excel" },
+      },
+    ],
+  },
+];
+
+export type SecuritySection = { title: string; paragraphs: string[]; points?: string[] };
+
+export const SECURITY_SECTIONS: SecuritySection[] = [
+  {
+    title: "Next Invoice làm gì trên Cổng Thuế",
+    paragraphs: [
+      "Next Invoice đăng nhập Cổng hóa đơn điện tử bằng tài khoản tra cứu bạn cung cấp và chỉ dùng các chức năng tra cứu:",
+    ],
+    points: [
+      "Lấy hồ sơ người nộp thuế để hiển thị tên doanh nghiệp",
+      "Tra cứu danh sách hóa đơn mua vào, bán ra",
+      "Xem chi tiết hàng hóa, dịch vụ của từng hóa đơn",
+      "Tải file XML của hóa đơn",
+    ],
+  },
+  {
+    title: "Những việc Next Invoice không làm",
+    paragraphs: [
+      "Hệ thống không lập, ký, gửi, điều chỉnh, thay thế hay hủy hóa đơn. Hệ thống không nộp tờ khai và không thay đổi thông tin đăng ký thuế của doanh nghiệp.",
+    ],
+  },
+  {
+    title: "Mật khẩu Cổng Thuế",
+    paragraphs: [
+      "Mật khẩu được mã hóa trước khi lưu và chỉ dùng để đăng nhập lại Cổng Thuế khi phiên làm việc hết hạn. Mã captcha khi đăng nhập được nhận dạng bởi dịch vụ do Next Invoice tự vận hành.",
+      "Khi bạn đổi mật khẩu trên Cổng Thuế, mật khẩu cũ đã lưu không còn đăng nhập được. Mã số thuế đó được đánh dấu cần đăng nhập lại cho đến khi bạn cập nhật.",
+    ],
+  },
+  {
+    title: "Dữ liệu hóa đơn được lưu thế nào",
+    paragraphs: [
+      "Dữ liệu Cổng Thuế trả về được lưu nguyên văn, tách riêng với các thông tin kỹ thuật của hệ thống, để có thể đối chiếu lại đúng như lúc tải về.",
+      "File XML được lưu trên kho lưu trữ đám mây Cloudflare R2. Khi bạn tải file, hệ thống cấp một đường dẫn tải có hiệu lực trong thời gian ngắn.",
+      "Dữ liệu thuộc về từng tài khoản Next Invoice. Nếu cùng một mã số thuế được thêm ở hai tài khoản khác nhau, hai bên không xem được dữ liệu của nhau.",
+    ],
+  },
+  {
+    title: "Khi bạn xóa một mã số thuế",
+    paragraphs: [
+      "Hóa đơn, chi tiết hàng hóa và file XML của mã số thuế đó bị xóa khỏi cơ sở dữ liệu và kho lưu trữ. Lịch sử các lượt đồng bộ được giữ lại để đối chiếu hạn mức đã trừ.",
+    ],
+  },
+  {
+    title: "Hỗ trợ kỹ thuật",
+    paragraphs: [
+      "Khi cần xử lý sự cố, quản trị viên của Next Invoice có thể vào tài khoản của bạn ở chế độ hỗ trợ. Mỗi phiên hỗ trợ có thời hạn tối đa 60 phút và đều được ghi lại trong nhật ký hệ thống.",
+    ],
+  },
+];

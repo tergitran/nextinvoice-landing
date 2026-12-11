@@ -34,6 +34,19 @@ export type NavItem = {
   description: string;
 };
 
+export const SUPPORT_NAV: NavItem[] = [
+  {
+    href: "/cau-hoi-thuong-gap",
+    label: "Câu hỏi thường gặp",
+    description: "Kết nối, đồng bộ, hạn mức và file tải về",
+  },
+  {
+    href: "/bao-mat-du-lieu",
+    label: "Bảo mật dữ liệu",
+    description: "Next Invoice làm gì với tài khoản Cổng Thuế của bạn",
+  },
+];
+
 /** Free public tools. Each is its own page; menu and footer both link here. */
 export const TOOL_NAV: NavItem[] = [
   {

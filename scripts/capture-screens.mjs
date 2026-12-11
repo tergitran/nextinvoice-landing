@@ -90,6 +90,8 @@ const CLIPS = {
   "tax-accounts": { x: 250, y: 60, width: 1190, height: 420 },
   "sync-history": { x: 250, y: 60, width: 1190, height: 700 },
   "tax-status": { x: 250, y: 190, width: 1190, height: 710 },
+  "sales-list": { x: 250, y: 60, width: 1190, height: 700 },
+  "account-switcher": { x: 250, y: 0, width: 760, height: 330 },
 };
 const SCALE = 2;
 
@@ -137,6 +139,17 @@ const SHOTS = {
     await page.goto(`${APP}/tax-accounts`, { waitUntil: "networkidle0" });
     await clickText(page, "Lịch sử đồng bộ", "button, [role=tab]");
     await sleep(2000);
+  },
+  async "sales-list"(page) {
+    await page.goto(`${APP}/invoices/sales`, { waitUntil: "networkidle0" });
+    await selectDemoCompany(page);
+    await sleep(2000);
+  },
+  async "account-switcher"(page) {
+    await page.goto(`${APP}/dashboard`, { waitUntil: "networkidle0" });
+    await selectDemoCompany(page);
+    await page.click("[role=combobox]");
+    await sleep(1000);
   },
   async "tax-status"(page) {
     await page.goto(`${APP}/tools/tax-status`, { waitUntil: "networkidle0" });

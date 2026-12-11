@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import CtaBanner from '@/components/CtaBanner';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
+import { CtaBand } from '@/components/site/blocks';
 import { XmlReaderTool } from '@/components/xml-viewer/XmlReaderTool';
 import { ShieldCheck, Zap, Printer, Lock } from 'lucide-react';
 
@@ -62,7 +62,7 @@ export default function XmlReaderPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="no-print print:hidden">
-        <Navbar />
+        <SiteHeader />
       </div>
 
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 print:p-0 print:m-0 print:max-w-none print:w-full print:block">
@@ -199,12 +199,12 @@ export default function XmlReaderPage() {
 
         {/* CTA Banner */}
         <div className="no-print print:hidden mt-20">
-          <CtaBanner />
+          <CtaBand title="Cần làm việc này với nhiều hóa đơn mỗi kỳ?" lead="Next Invoice tự đồng bộ hóa đơn từ Cổng Thuế, lưu XML, tải PDF gốc và xuất bảng kê cho mọi mã số thuế bạn quản lý." />
         </div>
       </main>
 
       <div className="no-print print:hidden">
-        <Footer />
+        <SiteFooter />
       </div>
     </div>
   );

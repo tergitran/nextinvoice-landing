@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import CtaBanner from '@/components/CtaBanner';
+import { SiteHeader } from '@/components/site/SiteHeader';
+import { SiteFooter } from '@/components/site/SiteFooter';
+import { CtaBand } from '@/components/site/blocks';
 import { TaxLookupTool } from '@/components/tax-lookup/TaxLookupTool';
 import { ShieldCheck, Zap, Download, Lock } from 'lucide-react';
 
@@ -61,7 +61,7 @@ export default function TaxLookupPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Navbar />
+      <SiteHeader />
 
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
         {/* Breadcrumb & Hero Header */}
@@ -182,11 +182,11 @@ export default function TaxLookupPage() {
 
         {/* Call to action section */}
         <div className="mt-20">
-          <CtaBanner />
+          <CtaBand title="Cần làm việc này với nhiều hóa đơn mỗi kỳ?" lead="Next Invoice tự đồng bộ hóa đơn từ Cổng Thuế, lưu XML, tải PDF gốc và xuất bảng kê cho mọi mã số thuế bạn quản lý." />
         </div>
       </main>
 
-      <Footer />
+      <SiteFooter />
     </div>
   );
 }

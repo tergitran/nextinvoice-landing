@@ -1,32 +1,20 @@
 import type { MetadataRoute } from "next";
+import { FEATURES, featureHref } from "@/content/features";
+import { SOLUTIONS, solutionHref } from "@/content/solutions";
+import { SITE_URL, SUPPORT_NAV, TOOL_NAV } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://nextinvoice.pro.vn";
-
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/tra-cuu-ma-so-thue`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/doc-file-xml`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/tra-cuu-hoa-don-goc`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 1.0,
-    },
+  const paths = [
+    "/",
+    ...FEATURES.map((f) => featureHref(f.slug)),
+    "/tien-ich-chrome",
+    ...SOLUTIONS.map((s) => solutionHref(s.slug)),
+    ...TOOL_NAV.map((t) => t.href),
+    ...SUPPORT_NAV.map((s) => s.href),
   ];
+  return paths.map((path) => ({
+    url: `${SITE_URL}${path === "/" ? "" : path}`,
+    changeFrequency: "monthly",
+    priority: path === "/" ? 1 : 0.8,
+  }));
 }

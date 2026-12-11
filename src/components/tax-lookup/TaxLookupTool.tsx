@@ -276,13 +276,13 @@ export function TaxLookupTool() {
       />
 
       {/* Input Section Card */}
-      <div className="relative rounded-3xl border border-slate-800 bg-slate-900/80 p-6 sm:p-8 shadow-2xl backdrop-blur-xl">
+      <div className="relative rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 shadow-2xl backdrop-blur-xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
           <div>
-            <label htmlFor="tax-codes-input" className="block text-base font-bold text-white">
+            <label htmlFor="tax-codes-input" className="block text-base font-bold text-slate-900">
               Danh sách mã số thuế cần tra cứu
             </label>
-            <p className="text-xs sm:text-sm text-slate-400 mt-1">
+            <p className="text-xs sm:text-sm text-slate-500 mt-1">
               Dán danh sách mã số thuế (phân cách bằng dấu phẩy, khoảng trắng hoặc mỗi mã 1 dòng). Hỗ trợ tối đa 50 MST/lượt tra cứu.
             </p>
           </div>
@@ -291,7 +291,7 @@ export function TaxLookupTool() {
             <button
               type="button"
               onClick={handlePasteClipboard}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition"
             >
               <Clipboard className="h-3.5 w-3.5" />
               <span>Dán clipboard</span>
@@ -300,7 +300,7 @@ export function TaxLookupTool() {
               <button
                 type="button"
                 onClick={handleClear}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-400 hover:bg-rose-500/10 transition"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-700 hover:bg-rose-500/10 transition"
               >
                 <Trash2 className="h-3.5 w-3.5" />
                 <span>Xóa</span>
@@ -318,19 +318,19 @@ export function TaxLookupTool() {
             onChange={(e) => setInputText(e.target.value)}
             disabled={progress.isProcessing}
             placeholder={`0102345678\n0301234567\n0409876543\n0102345678-001`}
-            className="w-full rounded-2xl border border-slate-800 bg-slate-950/80 p-4 text-sm font-mono text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-hidden transition"
+            className="w-full rounded-2xl border border-slate-200 bg-white p-4 text-sm font-mono text-slate-800 placeholder:text-slate-500 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-hidden transition"
           />
         </div>
 
         {/* Counter and Submit Button */}
         <div className="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-400">
+          <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500">
             <span>Đã nhận diện:</span>
-            <span className="font-bold text-white px-2 py-0.5 rounded-md bg-slate-800">
+            <span className="font-bold text-slate-900 px-2 py-0.5 rounded-md bg-slate-100">
               {parsedTaxCodes.length} MST
             </span>
             {parsedTaxCodes.length > 50 && (
-              <span className="text-amber-400 font-medium">
+              <span className="text-amber-700 font-medium">
                 (Sẽ lấy 50 MST đầu tiên cho lượt tra cứu này)
               </span>
             )}
@@ -362,24 +362,24 @@ export function TaxLookupTool() {
 
         {/* Error Alert */}
         {errorMessage && (
-          <div className="mt-4 flex items-start gap-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-sm text-rose-300">
-            <AlertCircle className="h-5 w-5 shrink-0 text-rose-400 mt-0.5" />
+          <div className="mt-4 flex items-start gap-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-sm text-rose-800">
+            <AlertCircle className="h-5 w-5 shrink-0 text-rose-700 mt-0.5" />
             <p className="leading-relaxed">{errorMessage}</p>
           </div>
         )}
 
         {/* Waiting Message */}
         {waitingMessage && (
-          <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-xs sm:text-sm text-amber-300">
-            <RotateCcw className="h-4 w-4 animate-spin text-amber-400 shrink-0" />
+          <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-xs sm:text-sm text-amber-800">
+            <RotateCcw className="h-4 w-4 animate-spin text-amber-700 shrink-0" />
             <span>{waitingMessage}</span>
           </div>
         )}
 
         {/* Progress Bar */}
         {(progress.isProcessing || progress.isCompleted) && (
-          <div className="mt-6 pt-6 border-t border-slate-800/80">
-            <div className="flex items-center justify-between text-xs font-semibold text-slate-300 mb-2">
+          <div className="mt-6 pt-6 border-t border-slate-200">
+            <div className="flex items-center justify-between text-xs font-semibold text-slate-400 mb-2">
               <span className="flex items-center gap-2">
                 {progress.isProcessing && (
                   <span className="inline-block h-2 w-2 rounded-full bg-blue-400 animate-ping" />
@@ -392,7 +392,7 @@ export function TaxLookupTool() {
               </span>
               <span>{percentComplete}%</span>
             </div>
-            <div className="h-2 w-full overflow-hidden rounded-full bg-slate-800">
+            <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
               <div
                 className="h-full bg-gradient-to-r from-blue-500 to-emerald-500 transition-all duration-300"
                 style={{ width: `${percentComplete}%` }}
@@ -407,30 +407,30 @@ export function TaxLookupTool() {
         <div className="space-y-4">
           {/* Stats Bar */}
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 text-center">
-              <div className="text-xs text-slate-400">Tổng đã tra cứu</div>
-              <div className="text-xl sm:text-2xl font-bold text-white mt-1">{counts.all}</div>
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-center">
+              <div className="text-xs text-slate-500">Tổng đã tra cứu</div>
+              <div className="text-xl sm:text-2xl font-bold text-slate-900 mt-1">{counts.all}</div>
             </div>
             <div className="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-4 text-center">
-              <div className="text-xs text-emerald-400">Đang hoạt động</div>
-              <div className="text-xl sm:text-2xl font-bold text-emerald-400 mt-1">{counts.active}</div>
+              <div className="text-xs text-emerald-700">Đang hoạt động</div>
+              <div className="text-xl sm:text-2xl font-bold text-emerald-700 mt-1">{counts.active}</div>
             </div>
             <div className="rounded-2xl border border-amber-500/20 bg-amber-500/5 p-4 text-center">
-              <div className="text-xs text-amber-400">Cần lưu ý / Tạm nghỉ</div>
-              <div className="text-xl sm:text-2xl font-bold text-amber-400 mt-1">{counts.warning}</div>
+              <div className="text-xs text-amber-700">Cần lưu ý / Tạm nghỉ</div>
+              <div className="text-xl sm:text-2xl font-bold text-amber-700 mt-1">{counts.warning}</div>
             </div>
             <div className="rounded-2xl border border-rose-500/20 bg-rose-500/5 p-4 text-center">
-              <div className="text-xs text-rose-400">Rủi ro / Đóng MST</div>
-              <div className="text-xl sm:text-2xl font-bold text-rose-400 mt-1">{counts.risk}</div>
+              <div className="text-xs text-rose-700">Rủi ro / Đóng MST</div>
+              <div className="text-xl sm:text-2xl font-bold text-rose-700 mt-1">{counts.risk}</div>
             </div>
-            <div className="col-span-2 sm:col-span-1 rounded-2xl border border-slate-800 bg-slate-900/60 p-4 text-center">
-              <div className="text-xs text-slate-400">Lỗi tra cứu</div>
-              <div className="text-xl sm:text-2xl font-bold text-slate-300 mt-1">{counts.error}</div>
+            <div className="col-span-2 sm:col-span-1 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-center">
+              <div className="text-xs text-slate-500">Lỗi tra cứu</div>
+              <div className="text-xl sm:text-2xl font-bold text-slate-400 mt-1">{counts.error}</div>
             </div>
           </div>
 
           {/* Table Toolbar */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl border border-slate-800 bg-slate-900/60">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl border border-slate-200 bg-slate-50">
             {/* Filter Pills */}
             <div className="flex flex-wrap items-center gap-1.5">
               <button
@@ -439,7 +439,7 @@ export function TaxLookupTool() {
                 className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
                   activeTab === 'ALL'
                     ? 'bg-blue-600 text-white'
-                    : 'bg-slate-800 text-slate-300 hover:bg-slate-700'
+                    : 'bg-slate-100 text-slate-400 hover:bg-slate-200'
                 }`}
               >
                 Tất cả ({counts.all})
@@ -450,7 +450,7 @@ export function TaxLookupTool() {
                 className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
                   activeTab === 'ACTIVE'
                     ? 'bg-emerald-600 text-white'
-                    : 'bg-slate-800 text-emerald-400 hover:bg-slate-700'
+                    : 'bg-slate-100 text-emerald-700 hover:bg-slate-200'
                 }`}
               >
                 Đang hoạt động ({counts.active})
@@ -461,7 +461,7 @@ export function TaxLookupTool() {
                 className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
                   activeTab === 'WARNING'
                     ? 'bg-amber-600 text-white'
-                    : 'bg-slate-800 text-amber-400 hover:bg-slate-700'
+                    : 'bg-slate-100 text-amber-700 hover:bg-slate-200'
                 }`}
               >
                 Cần lưu ý ({counts.warning})
@@ -472,7 +472,7 @@ export function TaxLookupTool() {
                 className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition ${
                   activeTab === 'RISK'
                     ? 'bg-rose-600 text-white'
-                    : 'bg-slate-800 text-rose-400 hover:bg-slate-700'
+                    : 'bg-slate-100 text-rose-700 hover:bg-slate-200'
                 }`}
               >
                 Rủi ro ({counts.risk})
@@ -482,13 +482,13 @@ export function TaxLookupTool() {
             {/* Search Box and Export Button */}
             <div className="flex items-center gap-2">
               <div className="relative">
-                <Search className="absolute left-3 top-2.5 h-3.5 w-3.5 text-slate-400" />
+                <Search className="absolute left-3 top-2.5 h-3.5 w-3.5 text-slate-500" />
                 <input
                   type="text"
                   placeholder="Lọc tên, MST..."
                   value={searchFilter}
                   onChange={(e) => setSearchFilter(e.target.value)}
-                  className="rounded-xl border border-slate-800 bg-slate-950 py-1.5 pl-8 pr-3 text-xs text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:outline-hidden w-40 sm:w-48"
+                  className="rounded-xl border border-slate-200 bg-white py-1.5 pl-8 pr-3 text-xs text-slate-800 placeholder:text-slate-500 focus:border-blue-500 focus:outline-hidden w-40 sm:w-48"
                 />
               </div>
 
@@ -504,10 +504,10 @@ export function TaxLookupTool() {
           </div>
 
           {/* Results Table */}
-          <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-xl">
+          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-xl">
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs text-slate-300">
-                <thead className="border-b border-slate-800 bg-slate-950/70 text-[11px] uppercase tracking-wider text-slate-400 font-semibold">
+              <table className="w-full text-left text-xs text-slate-400">
+                <thead className="border-b border-slate-200 bg-white text-[11px] uppercase tracking-wider text-slate-500 font-semibold">
                   <tr>
                     <th scope="col" className="py-3 px-3 w-12 text-center">STT</th>
                     <th scope="col" className="py-3 px-3 w-36">Mã số thuế</th>
@@ -517,7 +517,7 @@ export function TaxLookupTool() {
                     <th scope="col" className="py-3 px-3 min-w-[220px]">Địa chỉ trụ sở</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-800/60">
+                <tbody className="divide-y divide-slate-200">
                   {filteredItems.length === 0 ? (
                     <tr>
                       <td colSpan={6} className="py-8 text-center text-slate-500">
@@ -526,37 +526,37 @@ export function TaxLookupTool() {
                     </tr>
                   ) : (
                     filteredItems.map((item, idx) => (
-                      <tr key={item.taxCode || idx} className="hover:bg-slate-800/40 transition-colors">
+                      <tr key={item.taxCode || idx} className="hover:bg-slate-100 transition-colors">
                         <td className="py-3 px-3 text-center text-slate-500 font-mono">
                           {idx + 1}
                         </td>
-                        <td className="py-3 px-3 font-mono font-semibold text-white whitespace-nowrap">
+                        <td className="py-3 px-3 font-mono font-semibold text-slate-900 whitespace-nowrap">
                           <div className="flex items-center gap-1.5">
                             <span>{item.taxCode}</span>
                             <button
                               type="button"
                               onClick={() => handleCopy(item.taxCode)}
                               title="Sao chép MST"
-                              className="text-slate-500 hover:text-white transition"
+                              className="text-slate-500 hover:text-slate-900 transition"
                             >
                               {copiedTaxCode === item.taxCode ? (
-                                <Check className="h-3 w-3 text-emerald-400" />
+                                <Check className="h-3 w-3 text-emerald-700" />
                               ) : (
                                 <Copy className="h-3 w-3" />
                               )}
                             </button>
                           </div>
                         </td>
-                        <td className="py-3 px-3 font-medium text-slate-100">
-                          {item.name || (item.isSuccess ? '—' : <span className="text-rose-400 italic">{item.error || 'Lỗi tra cứu'}</span>)}
+                        <td className="py-3 px-3 font-medium text-slate-800">
+                          {item.name || (item.isSuccess ? '—' : <span className="text-rose-700 italic">{item.error || 'Lỗi tra cứu'}</span>)}
                         </td>
                         <td className="py-3 px-3">
                           <TaxStatusBadge status={item.status} isSuccess={item.isSuccess} />
                         </td>
-                        <td className="py-3 px-3 text-slate-300">
+                        <td className="py-3 px-3 text-slate-400">
                           {item.taxDepartment || '—'}
                         </td>
-                        <td className="py-3 px-3 text-slate-400 leading-relaxed">
+                        <td className="py-3 px-3 text-slate-500 leading-relaxed">
                           {item.address || '—'}
                         </td>
                       </tr>

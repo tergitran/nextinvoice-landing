@@ -165,18 +165,18 @@ export function OriginalInvoiceTool() {
       />
 
       {/* Quota Badge Indicator */}
-      <div className="no-print print:hidden flex items-center justify-between text-xs text-slate-400">
-        <div className="inline-flex items-center gap-2 rounded-full border border-slate-800 bg-slate-900/80 px-3.5 py-1.5 backdrop-blur-md">
-          <Clock className="h-3.5 w-3.5 text-purple-400" />
+      <div className="no-print print:hidden flex items-center justify-between text-xs text-slate-500">
+        <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 backdrop-blur-md">
+          <Clock className="h-3.5 w-3.5 text-purple-700" />
           <span>
-            Hạn mức: Còn <strong className="text-purple-300 font-bold">{rateLimit.remaining}/{MAX_LOOKUPS_PER_HOUR}</strong> lượt tra cứu trong 1 giờ này
+            Hạn mức: Còn <strong className="text-purple-800 font-bold">{rateLimit.remaining}/{MAX_LOOKUPS_PER_HOUR}</strong> lượt tra cứu trong 1 giờ này
           </span>
         </div>
         {rateLimit.isBlocked && (
           <button
             type="button"
             onClick={() => setLimitModalOpen(true)}
-            className="text-xs font-semibold text-purple-400 hover:text-purple-300 underline cursor-pointer"
+            className="text-xs font-semibold text-purple-700 hover:text-purple-800 underline cursor-pointer"
           >
             Xem chi tiết giới hạn
           </button>
@@ -185,21 +185,21 @@ export function OriginalInvoiceTool() {
 
       {/* Loading Overlay */}
       {loading && (
-        <div className="rounded-3xl border border-purple-500/30 bg-slate-900/90 p-12 text-center shadow-2xl backdrop-blur-xl animate-in fade-in-0 duration-200">
+        <div className="rounded-3xl border border-purple-500/30 bg-slate-50 p-12 text-center shadow-2xl backdrop-blur-xl animate-in fade-in-0 duration-200">
           <div className="flex flex-col items-center justify-center space-y-4">
             <div className="relative">
               <div className="size-16 rounded-full border-4 border-purple-500/20 border-t-purple-500 animate-spin" />
-              <Loader2 className="size-6 text-purple-400 absolute inset-0 m-auto animate-pulse" />
+              <Loader2 className="size-6 text-purple-700 absolute inset-0 m-auto animate-pulse" />
             </div>
-            <h4 className="text-lg font-bold text-white">Đang tải hóa đơn gốc từ Nhà cung cấp</h4>
-            <p className="text-sm text-purple-300/80 max-w-md">{loadingStage}</p>
+            <h4 className="text-lg font-bold text-slate-900">Đang tải hóa đơn gốc từ Nhà cung cấp</h4>
+            <p className="text-sm text-purple-700 max-w-md">{loadingStage}</p>
           </div>
         </div>
       )}
 
       {/* Upload Dropzone (Khi chưa chọn file) */}
       {!loading && !invoice && (
-        <div className="no-print print:hidden relative rounded-3xl border border-slate-800 bg-slate-900/80 p-8 sm:p-12 shadow-2xl backdrop-blur-xl text-center">
+        <div className="no-print print:hidden relative rounded-3xl border border-slate-200 bg-slate-50 p-8 sm:p-12 shadow-2xl backdrop-blur-xl text-center">
           <div
             onDragOver={(e) => { e.preventDefault(); setIsDragging(true); }}
             onDragLeave={() => setIsDragging(false)}
@@ -217,17 +217,17 @@ export function OriginalInvoiceTool() {
             className={`group cursor-pointer rounded-2xl border-2 border-dashed p-8 sm:p-14 transition-all duration-200 flex flex-col items-center justify-center ${
               isDragging
                 ? 'border-purple-500 bg-purple-500/10'
-                : 'border-slate-700/80 hover:border-purple-500/60 hover:bg-slate-800/40'
+                : 'border-slate-300 hover:border-purple-500/60 hover:bg-slate-100'
             }`}
           >
-            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20 group-hover:scale-110 transition-transform">
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-purple-500/10 text-purple-700 border border-purple-500/20 group-hover:scale-110 transition-transform">
               <Upload className="h-8 w-8" />
             </div>
 
-            <h3 className="mt-6 text-xl font-bold text-white">
-              Kéo & thả file <span className="text-purple-400 font-mono">.XML</span> vào đây để xem PDF gốc
+            <h3 className="mt-6 text-xl font-bold text-slate-900">
+              Kéo & thả file <span className="text-purple-700 font-mono">.XML</span> vào đây để xem PDF gốc
             </h3>
-            <p className="mt-2 text-sm text-slate-400 max-w-lg">
+            <p className="mt-2 text-sm text-slate-500 max-w-lg">
               Tự động nhận diện nhà cung cấp (Viettel, VNPT, MISA, BKAV, EasyInvoice, WinInvoice...) và trích xuất file PDF gốc có chữ ký số điện tử.
             </p>
           </div>
@@ -238,9 +238,9 @@ export function OriginalInvoiceTool() {
             <button
               type="button"
               onClick={() => void handleProcessXml(SAMPLE_ORIGINAL_INVOICE_XML, '0300631013_K25TSU_3906.xml')}
-              className="inline-flex items-center gap-2 rounded-xl border border-purple-500/30 bg-purple-500/10 px-4 py-2 text-xs font-bold text-purple-300 hover:bg-purple-500/20 hover:border-purple-500/50 transition cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-xl border border-purple-500/30 bg-purple-500/10 px-4 py-2 text-xs font-bold text-purple-800 hover:bg-purple-500/20 hover:border-purple-500/50 transition cursor-pointer"
             >
-              <Sparkles className="h-4 w-4 text-purple-400" />
+              <Sparkles className="h-4 w-4 text-purple-700" />
               <span>Thử ngay với file mẫu (Viettel S-Invoice)</span>
             </button>
           </div>
@@ -265,16 +265,16 @@ export function OriginalInvoiceTool() {
       {/* Render bản thể hiện TCT nếu fallback hoặc người dùng chuyển tab xem */}
       {!loading && invoice && (isFallback || showingTct) && (
         <div className="space-y-4">
-          <div className="no-print print:hidden flex items-center justify-between rounded-xl bg-slate-900 border border-slate-800 p-3 text-xs text-slate-300">
+          <div className="no-print print:hidden flex items-center justify-between rounded-xl bg-slate-50 border border-slate-200 p-3 text-xs text-slate-400">
             <span className="flex items-center gap-2">
-              <FileCheck2 className="h-4 w-4 text-emerald-400" />
-              <span>Bản thể hiện mẫu hóa đơn điện tử chuẩn Bộ Tài chính (TCT)</span>
+              <FileCheck2 className="h-4 w-4 text-emerald-700" />
+              <span>Bản thể hiện dựng từ file XML</span>
             </span>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => window.print()}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-slate-700 transition cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-800 hover:bg-slate-200 transition cursor-pointer"
               >
                 <Printer className="h-3.5 w-3.5" />
                 <span>In / Tải PDF TCT</span>
@@ -283,7 +283,7 @@ export function OriginalInvoiceTool() {
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-400 hover:text-white transition cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-500 hover:text-slate-900 transition cursor-pointer"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   <span>Chọn file khác</span>
@@ -292,7 +292,7 @@ export function OriginalInvoiceTool() {
             </div>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-800 bg-slate-900/60 p-4 sm:p-6 shadow-2xl">
+          <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-6 shadow-2xl">
             <XmlInvoiceTemplate invoice={invoice} />
           </div>
         </div>

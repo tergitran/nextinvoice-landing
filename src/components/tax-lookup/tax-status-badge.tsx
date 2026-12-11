@@ -25,7 +25,7 @@ export function getTaxStatusConfig(status: string | null, isSuccess: boolean) {
 
   if (category === 'ERROR') {
     return {
-      classes: 'bg-red-500/10 text-red-400 border-red-500/20',
+      classes: 'bg-red-500/10 text-red-700 border-red-500/20',
       label: status || 'Lỗi tra cứu',
       category: 'ERROR',
       icon: XCircle,
@@ -34,7 +34,7 @@ export function getTaxStatusConfig(status: string | null, isSuccess: boolean) {
 
   if (category === 'ACTIVE') {
     return {
-      classes: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+      classes: 'bg-emerald-500/10 text-emerald-700 border-emerald-500/20',
       label: status || 'Đang hoạt động',
       category: 'ACTIVE',
       icon: CheckCircle2,
@@ -43,7 +43,7 @@ export function getTaxStatusConfig(status: string | null, isSuccess: boolean) {
 
   if (category === 'RISK') {
     return {
-      classes: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
+      classes: 'bg-rose-500/15 text-rose-800 border-rose-500/30',
       label: status || 'Rủi ro / Đóng MST',
       category: 'RISK',
       icon: XCircle,
@@ -51,7 +51,7 @@ export function getTaxStatusConfig(status: string | null, isSuccess: boolean) {
   }
 
   return {
-    classes: 'bg-amber-500/10 text-amber-300 border-amber-500/20',
+    classes: 'bg-amber-500/10 text-amber-800 border-amber-500/20',
     label: status || 'Cần lưu ý',
     category: 'WARNING',
     icon: AlertTriangle,

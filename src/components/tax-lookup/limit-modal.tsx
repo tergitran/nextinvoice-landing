@@ -20,12 +20,12 @@ export function LimitModal({ open, onClose, totalPasted }: LimitModalProps) {
         <div className="absolute -top-24 -right-24 h-48 w-48 rounded-full bg-blue-500/20 blur-3xl pointer-events-none" />
 
         <DialogHeader className="flex-row gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-700 border border-blue-500/20">
             <ShieldAlert className="h-6 w-6" />
           </div>
 
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-blue-500/10 px-3 py-1 text-xs font-semibold text-blue-400 border border-blue-500/20 mb-2">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-blue-500/10 px-3 py-1 text-xs font-semibold text-blue-700 border border-blue-500/20 mb-2">
               <Sparkles className="h-3.5 w-3.5" />
               <span>Tiện ích công khai miễn phí</span>
             </div>
@@ -34,27 +34,27 @@ export function LimitModal({ open, onClose, totalPasted }: LimitModalProps) {
               Đã nhận diện {totalPasted} mã số thuế
             </DialogTitle>
             <DialogDescription>
-              Công cụ tra cứu vãng lai miễn phí hỗ trợ tối đa <strong className="text-white">50 MST</strong> mỗi lượt. Hệ thống <strong className="text-blue-400">đang tự động tra cứu 50 mã đầu tiên</strong> ngay bây giờ.
+              Công cụ tra cứu vãng lai miễn phí hỗ trợ tối đa <strong className="text-slate-900">50 MST</strong> mỗi lượt. Hệ thống <strong className="text-blue-700">đang tự động tra cứu 50 mã đầu tiên</strong> ngay bây giờ.
             </DialogDescription>
           </div>
         </DialogHeader>
 
         {/* Value Proposition Box */}
-        <div className="mt-5 rounded-xl border border-slate-800 bg-slate-950/60 p-4 space-y-2.5 text-xs text-slate-300">
-          <div className="font-semibold text-slate-200 text-sm mb-1">
+        <div className="mt-5 rounded-xl border border-slate-200 bg-white p-4 space-y-2.5 text-xs text-slate-400">
+          <div className="font-semibold text-slate-800 text-sm mb-1">
             Đăng ký tài khoản Next Invoice để nhận thêm đặc quyền:
           </div>
           <div className="flex items-center gap-2">
-            <Check className="h-4 w-4 text-emerald-400 shrink-0" />
-            <span>Tra cứu hàng loạt <strong className="text-white">không giới hạn số lượng</strong></span>
+            <Check className="h-4 w-4 text-emerald-700 shrink-0" />
+            <span>Tra cứu tối đa <strong className="text-slate-900">500 mã số thuế</strong> mỗi lượt</span>
           </div>
           <div className="flex items-center gap-2">
-            <Check className="h-4 w-4 text-emerald-400 shrink-0" />
-            <span>Tự động đồng bộ toàn bộ HĐ Mua vào - Bán ra từ Cổng Tổng cục Thuế</span>
+            <Check className="h-4 w-4 text-emerald-700 shrink-0" />
+            <span>Tự động đồng bộ hóa đơn mua vào, bán ra từ Cổng Thuế</span>
           </div>
           <div className="flex items-center gap-2">
-            <Check className="h-4 w-4 text-emerald-400 shrink-0" />
-            <span>Cảnh báo rủi ro người bán tự động & xuất bảng kê thuế 1-click</span>
+            <Check className="h-4 w-4 text-emerald-700 shrink-0" />
+            <span>Xuất danh sách hóa đơn và bảng kê chi tiết hàng hóa ra Excel</span>
           </div>
         </div>
 

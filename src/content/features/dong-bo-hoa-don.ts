@@ -12,13 +12,13 @@ export const dongBoHoaDon: FeaturePage = {
     "Đồng bộ hóa đơn mua vào, bán ra, gồm cả hóa đơn khởi tạo từ máy tính tiền, từ hoadondientu.gdt.gov.vn. Chọn khoảng ngày, theo dõi tiến độ và tự động đồng bộ mỗi đêm.",
   heading: "Đồng bộ hóa đơn từ Cổng Thuế, theo yêu cầu hoặc tự động mỗi đêm",
   lead:
-    "Thêm mã số thuế một lần. Next Invoice đăng nhập Cổng hóa đơn điện tử, lấy hóa đơn theo khoảng ngày bạn chọn, rồi mỗi đêm tự lấy tiếp những hóa đơn mới phát sinh.",
+    "Thêm mã số thuế một lần. Fintra đăng nhập Cổng hóa đơn điện tử, lấy hóa đơn theo khoảng ngày bạn chọn, rồi mỗi đêm tự lấy tiếp những hóa đơn mới phát sinh.",
   heroImage: shot("sync-dialog", "Hộp thoại chọn khoảng ngày và loại hóa đơn cần đồng bộ"),
   blocks: [
     {
       title: "Bốn loại hóa đơn, chọn trong một lần",
       paragraphs: [
-        "Trên Cổng Thuế, hóa đơn mua vào, bán ra và hóa đơn khởi tạo từ máy tính tiền nằm ở các mục tra cứu khác nhau. Next Invoice gom lại thành bốn ô đánh dấu, bạn chọn loại nào thì lấy loại đó.",
+        "Trên Cổng Thuế, hóa đơn mua vào, bán ra và hóa đơn khởi tạo từ máy tính tiền nằm ở các mục tra cứu khác nhau. Fintra gom lại thành bốn ô đánh dấu, bạn chọn loại nào thì lấy loại đó.",
       ],
       points: [
         "Mua vào, hóa đơn điện tử thường",

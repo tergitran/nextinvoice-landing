@@ -39,14 +39,14 @@ export const SOLUTIONS: SolutionPage[] = [
       "Kế toán nội bộ có sẵn hóa đơn mua vào, bán ra từ Cổng Thuế mỗi ngày, rà soát nhà cung cấp, xuất bảng kê chi tiết hàng hóa và theo dõi thuế GTGT theo kỳ.",
     heading: "Kế toán nội bộ có đủ hóa đơn mỗi kỳ, không phải tải tay từ Cổng Thuế",
     lead:
-      "Next Invoice giữ danh sách hóa đơn mua vào, bán ra của doanh nghiệp luôn cập nhật. Đến cuối kỳ, kế toán chỉ còn việc đối chiếu và kê khai.",
-    heroImage: shot("sales-list", "Danh sách hóa đơn bán ra của doanh nghiệp trên Next Invoice"),
+      "Fintra giữ danh sách hóa đơn mua vào, bán ra của doanh nghiệp luôn cập nhật. Đến cuối kỳ, kế toán chỉ còn việc đối chiếu và kê khai.",
+    heroImage: shot("sales-list", "Danh sách hóa đơn bán ra của doanh nghiệp trên Fintra"),
     problemTitle: "Cuối kỳ thường mất thời gian ở đâu",
     problem: [
       "Hóa đơn đầu vào đến từ nhiều nhà cung cấp: qua email, qua tin nhắn, có khi không được gửi. Nguồn đầy đủ nhất là Cổng Thuế, nhưng mỗi lần lấy phải đăng nhập, nhập captcha, chọn từng loại hóa đơn và từng khoảng ngày.",
       "Tải xong danh sách vẫn chưa hết việc. Kế toán còn phải mở từng hóa đơn để lấy chi tiết hàng hóa, tìm file PDF trên trang của người bán và kiểm tra nhà cung cấp còn hoạt động hay không.",
     ],
-    workflowTitle: "Một kỳ làm việc với Next Invoice",
+    workflowTitle: "Một kỳ làm việc với Fintra",
     workflow: [
       {
         when: "Mỗi ngày",
@@ -94,10 +94,10 @@ export const SOLUTIONS: SolutionPage[] = [
     navDescription: "Theo dõi hóa đơn của nhiều doanh nghiệp khách hàng trên một tài khoản",
     metaTitle: "Quản lý hóa đơn điện tử cho kế toán dịch vụ và đại lý thuế",
     metaDescription:
-      "Thêm mã số thuế của từng khách hàng vào một tài khoản Next Invoice, chuyển qua lại giữa các doanh nghiệp, biết ngay mã số thuế nào cần xử lý và dùng chung hạn mức hóa đơn.",
+      "Thêm mã số thuế của từng khách hàng vào một tài khoản Fintra, chuyển qua lại giữa các doanh nghiệp, biết ngay mã số thuế nào cần xử lý và dùng chung hạn mức hóa đơn.",
     heading: "Theo dõi hóa đơn của nhiều doanh nghiệp khách hàng trên một tài khoản",
     lead:
-      "Kế toán dịch vụ và đại lý thuế thêm mã số thuế của từng khách hàng vào Next Invoice, rồi chuyển qua lại giữa các doanh nghiệp mà không phải đăng nhập lại Cổng Thuế.",
+      "Kế toán dịch vụ và đại lý thuế thêm mã số thuế của từng khách hàng vào Fintra, rồi chuyển qua lại giữa các doanh nghiệp mà không phải đăng nhập lại Cổng Thuế.",
     heroImage: shot("account-switcher", "Chọn doanh nghiệp cần làm việc từ danh sách mã số thuế"),
     problemTitle: "Khi phụ trách nhiều doanh nghiệp",
     problem: [

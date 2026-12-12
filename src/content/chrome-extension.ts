@@ -9,18 +9,18 @@ export const chromeExtension: FeaturePage = {
   icon: Puzzle,
   navLabel: "Tiện ích Chrome",
   navDescription: "Xuất Excel, tải PDF gốc, tra MST ngay trên trang Cổng Thuế; tự điền captcha",
-  metaTitle: "Tiện ích Chrome Next Invoice cho trang Cổng Thuế",
+  metaTitle: "Tiện ích Chrome Fintra cho trang Cổng Thuế",
   metaDescription:
     "Tiện ích Chrome miễn phí: thêm nút Excel chi tiết, PDF gốc và tra cứu tình trạng MST vào trang tra cứu hóa đơn trên hoadondientu.gdt.gov.vn, tự nhận dạng và điền mã captcha.",
   heading: "Tiện ích Chrome: thao tác ngay trên trang tra cứu của Cổng Thuế",
   lead:
     "Tiện ích thêm một thanh công cụ vào bảng tra cứu hóa đơn trên hoadondientu.gdt.gov.vn và tự điền mã captcha trên các trang đăng nhập. Cài miễn phí từ Chrome Web Store.",
-  heroImage: shot("ext-toolbar", "Thanh công cụ Next Invoice trên trang tra cứu hóa đơn của Cổng Thuế"),
+  heroImage: shot("ext-toolbar", "Thanh công cụ Fintra trên trang tra cứu hóa đơn của Cổng Thuế"),
   blocks: [
     {
       title: "Ba thao tác cho hóa đơn đang chọn",
       paragraphs: [
-        "Chọn một dòng trong bảng kết quả tra cứu trên Cổng Thuế, thanh công cụ Next Invoice hiện số hóa đơn đang chọn và ba nút:",
+        "Chọn một dòng trong bảng kết quả tra cứu trên Cổng Thuế, thanh công cụ Fintra hiện số hóa đơn đang chọn và ba nút:",
       ],
       points: [
         "Excel chi tiết: lấy chi tiết hàng hóa của hóa đơn từ Cổng Thuế và xuất ra file Excel",
@@ -39,13 +39,13 @@ export const chromeExtension: FeaturePage = {
     {
       title: "Dùng được khi chưa có tài khoản",
       paragraphs: [
-        "Bạn không cần tài khoản Next Invoice để cài và dùng tiện ích. Khi chưa đăng nhập, việc tải PDF gốc giới hạn 10 lượt mỗi giờ. Đăng nhập tài khoản Next Invoice trong tiện ích để bỏ giới hạn này.",
+        "Bạn không cần tài khoản Fintra để cài và dùng tiện ích. Khi chưa đăng nhập, việc tải PDF gốc giới hạn 10 lượt mỗi giờ. Đăng nhập tài khoản Fintra trong tiện ích để bỏ giới hạn này.",
       ],
     },
   ],
   notes: [
     "Tiện ích cần quyền đọc nội dung trang trên các website để tìm ô captcha. Ảnh captcha được nhận dạng ngay trong trình duyệt.",
-    "Khi bấm PDF gốc hoặc Tra cứu tình trạng MST, thông tin của hóa đơn đang chọn được gửi tới máy chủ Next Invoice để tra cứu.",
+    "Khi bấm PDF gốc hoặc Tra cứu tình trạng MST, thông tin của hóa đơn đang chọn được gửi tới máy chủ Fintra để tra cứu.",
     "Tiện ích chỉ hoạt động trên Google Chrome và các trình duyệt cài được tiện ích từ Chrome Web Store.",
   ],
   related: ["tai-hoa-don-goc", "kiem-tra-ma-so-thue"],

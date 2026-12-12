@@ -95,7 +95,7 @@ export function SiteHeader() {
         className="relative mx-auto flex h-16 max-w-7xl items-center gap-8 px-4 sm:px-6 lg:px-8"
         aria-label="Điều hướng chính"
       >
-        <Link href="/" aria-label="Next Invoice, trang chủ" className="shrink-0" onPointerEnter={closeNow}>
+        <Link href="/" aria-label="Fintra, trang chủ" className="shrink-0" onPointerEnter={closeNow}>
           <Logo size="sm" />
         </Link>
 

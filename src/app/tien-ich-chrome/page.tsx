@@ -29,7 +29,7 @@ export default function ChromeExtensionPage() {
       actions={<InstallButton />}
       cta={{
         title: "Cài tiện ích và mở trang tra cứu của Cổng Thuế",
-        lead: "Thanh công cụ Next Invoice xuất hiện ngay trên bảng kết quả tra cứu hóa đơn.",
+        lead: "Thanh công cụ Fintra xuất hiện ngay trên bảng kết quả tra cứu hóa đơn.",
         action: <InstallButton />,
       }}
     />

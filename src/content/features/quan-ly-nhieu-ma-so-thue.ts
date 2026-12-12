@@ -9,7 +9,7 @@ export const quanLyNhieuMaSoThue: FeaturePage = {
   navDescription: "Nhiều doanh nghiệp, một tài khoản, một ví hạn mức hóa đơn dùng chung",
   metaTitle: "Quản lý hóa đơn của nhiều mã số thuế trên một tài khoản",
   metaDescription:
-    "Thêm nhiều mã số thuế vào một tài khoản Next Invoice. Theo dõi trạng thái kết nối Cổng Thuế, số liệu mua vào, bán ra, thuế GTGT từng doanh nghiệp và dùng chung hạn mức hóa đơn.",
+    "Thêm nhiều mã số thuế vào một tài khoản Fintra. Theo dõi trạng thái kết nối Cổng Thuế, số liệu mua vào, bán ra, thuế GTGT từng doanh nghiệp và dùng chung hạn mức hóa đơn.",
   heading: "Quản lý hóa đơn của nhiều mã số thuế trên một tài khoản",
   lead:
     "Dành cho kế toán phụ trách nhiều doanh nghiệp. Mỗi mã số thuế có dữ liệu, lịch đồng bộ và trạng thái kết nối riêng. Hạn mức hóa đơn dùng chung cho cả tài khoản.",
@@ -19,7 +19,7 @@ export const quanLyNhieuMaSoThue: FeaturePage = {
       title: "Thêm mã số thuế, không giới hạn số lượng",
       paragraphs: [
         "Mỗi mã số thuế được kết nối bằng tài khoản tra cứu riêng của doanh nghiệp trên Cổng Thuế. Tên doanh nghiệp được lấy từ hồ sơ trên Cổng Thuế khi kết nối.",
-        "Dữ liệu của bạn tách biệt với người dùng khác. Nếu cùng một mã số thuế được thêm ở tài khoản Next Invoice khác, hai bên không thấy dữ liệu của nhau.",
+        "Dữ liệu của bạn tách biệt với người dùng khác. Nếu cùng một mã số thuế được thêm ở tài khoản Fintra khác, hai bên không thấy dữ liệu của nhau.",
       ],
     },
     {

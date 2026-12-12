@@ -24,7 +24,7 @@ export const taiHoaDonGoc: FeaturePage = {
     {
       title: "Hóa đơn không có XML trên Cổng Thuế được ghi rõ lý do",
       paragraphs: [
-        "Một số hóa đơn không có hồ sơ gốc trên Cổng Thuế. Trường hợp này thường gặp ở hóa đơn khởi tạo từ máy tính tiền, xăng dầu, viễn thông và điện. Next Invoice ghi lại thông báo của Cổng Thuế và đánh dấu hóa đơn đã hoàn tất, thay vì thử tải lại nhiều lần.",
+        "Một số hóa đơn không có hồ sơ gốc trên Cổng Thuế. Trường hợp này thường gặp ở hóa đơn khởi tạo từ máy tính tiền, xăng dầu, viễn thông và điện. Fintra ghi lại thông báo của Cổng Thuế và đánh dấu hóa đơn đã hoàn tất, thay vì thử tải lại nhiều lần.",
         "Với những hóa đơn này, file gốc cần lấy trên trang tra cứu của người bán hoặc của nhà cung cấp hóa đơn điện tử.",
       ],
     },

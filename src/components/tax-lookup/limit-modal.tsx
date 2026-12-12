@@ -42,7 +42,7 @@ export function LimitModal({ open, onClose, totalPasted }: LimitModalProps) {
         {/* Value Proposition Box */}
         <div className="mt-5 rounded-xl border border-slate-200 bg-white p-4 space-y-2.5 text-xs text-slate-400">
           <div className="font-semibold text-slate-800 text-sm mb-1">
-            Đăng ký tài khoản Next Invoice để nhận thêm đặc quyền:
+            Đăng ký tài khoản Fintra để nhận thêm đặc quyền:
           </div>
           <div className="flex items-center gap-2">
             <Check className="h-4 w-4 text-emerald-700 shrink-0" />

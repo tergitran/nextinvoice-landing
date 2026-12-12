@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 const PATH = "/tra-cuu-hoa-don-goc";
 const TITLE = "Tra cứu hóa đơn gốc từ file XML";
 const DESCRIPTION =
-  "Chọn file XML của một hóa đơn, Next Invoice tìm trang tra cứu của nhà cung cấp hóa đơn điện tử và tải về file PDF bản gốc. Miễn phí, không cần tài khoản.";
+  "Chọn file XML của một hóa đơn, Fintra tìm trang tra cứu của nhà cung cấp hóa đơn điện tử và tải về file PDF bản gốc. Miễn phí, không cần tài khoản.";
 
 export const metadata: Metadata = {
   title: `${TITLE} miễn phí`,
@@ -29,7 +29,7 @@ export default function OriginalInvoiceLookupPage() {
       ]}
       notes={[
         "Mỗi giờ được tra cứu 10 hóa đơn khi chưa đăng nhập.",
-        "Nội dung file XML được gửi tới máy chủ Next Invoice để tìm trang tra cứu của nhà cung cấp.",
+        "Nội dung file XML được gửi tới máy chủ Fintra để tìm trang tra cứu của nhà cung cấp.",
         "Nếu nhà cung cấp chưa được hỗ trợ hoặc trang tra cứu của họ không phản hồi, công cụ hiển thị bản thể hiện dựng từ file XML để bạn xem và in.",
       ]}
       feature={{

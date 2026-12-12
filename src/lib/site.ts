@@ -43,7 +43,7 @@ export const SUPPORT_NAV: NavItem[] = [
   {
     href: "/bao-mat-du-lieu",
     label: "Bảo mật dữ liệu",
-    description: "Next Invoice làm gì với tài khoản Cổng Thuế của bạn",
+    description: "Fintra làm gì với tài khoản Cổng Thuế của bạn",
   },
 ];
 

@@ -17,7 +17,7 @@ export function SiteFooter() {
     <footer className="bg-slate-50 text-sm text-slate-600 print:hidden">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] lg:px-8">
         <div>
-          <Link href="/" aria-label="Next Invoice, trang chủ">
+          <Link href="/" aria-label="Fintra, trang chủ">
             <Logo size="sm" />
           </Link>
           <p className="mt-4 max-w-xs leading-relaxed">
@@ -72,7 +72,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-slate-200">
         <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-slate-500 sm:px-6 lg:px-8">
-          © Next Invoice
+          © Fintra
         </p>
       </div>
       {/* Rendered with each page, not the root layout, so it starts only after the page content has hydrated. */}

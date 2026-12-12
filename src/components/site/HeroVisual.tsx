@@ -91,7 +91,7 @@ export function HeroVisual({ shot }: { shot: Screenshot }) {
 
       <Image
         src="/hero-accountant.webp"
-        alt="Kế toán viên giới thiệu Next Invoice"
+        alt="Kế toán viên giới thiệu Fintra"
         width={900}
         height={1409}
         priority

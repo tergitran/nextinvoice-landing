@@ -7,9 +7,9 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { Container, CtaBand, reveal } from "@/components/site/blocks";
 import { FAQ_GROUPS } from "@/content/support";
 
-const TITLE = "Câu hỏi thường gặp về Next Invoice";
+const TITLE = "Câu hỏi thường gặp về Fintra";
 const DESCRIPTION =
-  "Giải đáp về cách kết nối mã số thuế, đồng bộ hóa đơn, cách tính hạn mức, file XML, PDF gốc và bảng kê Excel trên Next Invoice.";
+  "Giải đáp về cách kết nối mã số thuế, đồng bộ hóa đơn, cách tính hạn mức, file XML, PDF gốc và bảng kê Excel trên Fintra.";
 
 export const metadata: Metadata = {
   title: TITLE,

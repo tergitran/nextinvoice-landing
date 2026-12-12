@@ -3,18 +3,18 @@ import { shot } from "./screens";
 type Summary = { before: string; after: string };
 
 export const HOME = {
-  metaTitle: "Next Invoice: Đồng bộ và quản lý hóa đơn điện tử từ Cổng Thuế",
+  metaTitle: "Fintra: Đồng bộ và quản lý hóa đơn điện tử từ Cổng Thuế",
   metaDescription:
-    "Next Invoice lấy hóa đơn mua vào, bán ra từ Cổng hóa đơn điện tử của Tổng cục Thuế, kèm chi tiết hàng hóa và file XML gốc. Xuất bảng kê Excel, tải PDF gốc, kiểm tra mã số thuế nhà cung cấp.",
+    "Fintra lấy hóa đơn mua vào, bán ra từ Cổng hóa đơn điện tử của Tổng cục Thuế, kèm chi tiết hàng hóa và file XML gốc. Xuất bảng kê Excel, tải PDF gốc, kiểm tra mã số thuế nhà cung cấp.",
   heading: "Hóa đơn mua vào, bán ra tự về từ Cổng Thuế mỗi ngày",
   lead:
-    "Next Invoice đăng nhập Cổng hóa đơn điện tử thay bạn, lấy đủ hóa đơn thường và hóa đơn khởi tạo từ máy tính tiền, kèm chi tiết hàng hóa và file XML gốc. Kế toán chỉ cần lọc, đối chiếu và xuất bảng kê.",
+    "Fintra đăng nhập Cổng hóa đơn điện tử thay bạn, lấy đủ hóa đơn thường và hóa đơn khởi tạo từ máy tính tiền, kèm chi tiết hàng hóa và file XML gốc. Kế toán chỉ cần lọc, đối chiếu và xuất bảng kê.",
   heroPoints: [
     "Dùng trên trình duyệt, không cần cài đặt",
     "Nhiều mã số thuế trong một tài khoản",
     "Chỉ trừ hạn mức với hóa đơn mới, đồng bộ lại không tính thêm",
   ],
-  heroImage: shot("dashboard", "Màn hình tổng quan Next Invoice với số liệu hóa đơn mua vào, bán ra"),
+  heroImage: shot("dashboard", "Màn hình tổng quan Fintra với số liệu hóa đơn mua vào, bán ra"),
 
   featuresTitle: "Thay những việc lặp lại trên Cổng Thuế",
   featuresLead:

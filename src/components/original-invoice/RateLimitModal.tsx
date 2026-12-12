@@ -71,7 +71,7 @@ export function RateLimitModal({ open, onClose, resetInSeconds: initialSeconds }
         {/* Value Proposition Box */}
         <div className="mt-4 rounded-xl border border-slate-200 bg-white p-4 space-y-2.5 text-xs text-slate-400">
           <div className="font-semibold text-slate-800 text-sm mb-1">
-            Đăng ký sử dụng Next Invoice để mở khóa toàn bộ tiện ích:
+            Đăng ký sử dụng Fintra để mở khóa toàn bộ tiện ích:
           </div>
           <div className="flex items-center gap-2">
             <Check className="h-4 w-4 text-emerald-700 shrink-0" />

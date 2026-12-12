@@ -8,7 +8,7 @@ import { SECURITY_SECTIONS } from "@/content/support";
 
 const TITLE = "Bảo mật dữ liệu và quyền truy cập Cổng Thuế";
 const DESCRIPTION =
-  "Next Invoice làm gì với tài khoản Cổng Thuế của bạn, mật khẩu được lưu ra sao, dữ liệu hóa đơn được lưu ở đâu và điều gì xảy ra khi bạn xóa một mã số thuế.";
+  "Fintra làm gì với tài khoản Cổng Thuế của bạn, mật khẩu được lưu ra sao, dữ liệu hóa đơn được lưu ở đâu và điều gì xảy ra khi bạn xóa một mã số thuế.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -49,7 +49,7 @@ export default function SecurityPage() {
             </div>
           </Container>
         </section>
-        <CtaBand title="Kết nối mã số thuế đầu tiên" lead="Next Invoice chỉ dùng quyền tra cứu trên Cổng Thuế để lấy hóa đơn cho bạn." />
+        <CtaBand title="Kết nối mã số thuế đầu tiên" lead="Fintra chỉ dùng quyền tra cứu trên Cổng Thuế để lấy hóa đơn cho bạn." />
       </main>
       <SiteFooter />
     </>

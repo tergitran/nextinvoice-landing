@@ -8,7 +8,7 @@ export function Container({ className, children }: { className?: string; childre
   return <div className={cn("mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8", className)}>{children}</div>;
 }
 
-/** Product screenshot in a thin app frame. Screenshots are captures of the Next Invoice web app filled with sample data. */
+/** Product screenshot in a thin app frame. Screenshots are captures of the Fintra web app filled with sample data. */
 export function ScreenshotFrame({ shot, priority, className }: { shot: Screenshot; priority?: boolean; className?: string }) {
   return (
     <figure className={cn("overflow-hidden rounded-xl transition-shadow duration-300 hover:shadow-[0_20px_50px_-16px_rgba(15,23,42,0.28)] border border-slate-200 bg-white shadow-[0_12px_40px_-12px_rgba(15,23,42,0.18)]", className)}>

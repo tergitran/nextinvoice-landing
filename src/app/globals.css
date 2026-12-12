@@ -6,15 +6,37 @@
   --color-dialog-muted: #cbd5e1;
   --color-dialog-accent: #1e293b;
   --color-dialog-overlay: rgb(2 6 23 / 0.8);
-  --color-dialog-blue: rgb(59 130 246 / 0.3);
+  --color-dialog-blue: rgb(91 61 245 / 0.3);
   --color-dialog-purple: rgb(168 85 247 / 0.3);
   --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --color-brand-50: #eff6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-500: #2563eb;
-  --color-brand-600: #1d4ed8;
-  --color-brand-700: #1e40af;
-  --color-brand-900: #1e3a8a;
+  /* Fintra brand: Indigo #5B3DF5 (chính), Ledger Navy #12123A, Mint #12B886 (điểm nhấn), Mint đậm #0B7A59 (chữ) */
+  --color-brand-50: #f3f1ff;
+  --color-brand-100: #e9e6ff;
+  --color-brand-500: #7259f7;
+  --color-brand-600: #5b3df5;
+  --color-brand-700: #4a2fd6;
+  --color-brand-900: #2d1f7e;
+  --color-navy: #12123a;
+  --color-mint: #12b886;
+  --color-mint-strong: #0b7a59;
+
+  /* The site styles its primary color with Tailwind's blue-* classes; remap that scale to Fintra Indigo. */
+  --color-blue-50: #f3f1ff;
+  --color-blue-100: #e9e6ff;
+  --color-blue-200: #d4cdff;
+  --color-blue-300: #b5aafd;
+  --color-blue-400: #9280fa;
+  --color-blue-500: #7259f7;
+  --color-blue-600: #5b3df5;
+  --color-blue-700: #4a2fd6;
+  --color-blue-800: #3a24a8;
+  --color-blue-900: #2d1f7e;
+  --color-blue-950: #1c1450;
+
+  /* Success and positive figures use emerald-*; align it with Fintra Mint. 700 stays dark enough for text on white. */
+  --color-emerald-500: #12b886;
+  --color-emerald-600: #0e9c72;
+  --color-emerald-700: #0b7a59;
 }
 
 /* Custom smooth styling with sticky top compatibility */
@@ -33,21 +55,21 @@ body {
   color: #0f172a;
 }
 
-/* Soft brand backgrounds: warm peach on the left fading to light blue on the right */
+/* Soft brand backgrounds: a touch of mint on the left fading to Fintra lavender on the right */
 .bg-soft-hero {
   background:
-    radial-gradient(45% 60% at 0% 0%, #ffece4 0%, rgb(255 236 228 / 0) 70%),
-    radial-gradient(40% 55% at 100% 10%, #e3ebff 0%, rgb(227 235 255 / 0) 70%),
-    linear-gradient(180deg, #ffffff 0%, #f7f5ff 50%, #ebe8ff 100%);
+    radial-gradient(45% 60% at 0% 0%, #e3f7ef 0%, rgb(227 247 239 / 0) 70%),
+    radial-gradient(40% 55% at 100% 10%, #e9e6ff 0%, rgb(233 230 255 / 0) 70%),
+    linear-gradient(180deg, #ffffff 0%, #f7f7fb 50%, #eeebff 100%);
 }
 
 /* Alternate section background, separating sections without border lines */
 .bg-soft-section {
-  background: linear-gradient(180deg, #f8f9ff 0%, #f1f4fd 100%);
+  background: linear-gradient(180deg, #f9f8ff 0%, #f3f1fd 100%);
 }
 
 .bg-soft-band {
-  background: linear-gradient(100deg, #fde9e1 0%, #fbf3f0 32%, #f0f4ff 66%, #dce6ff 100%);
+  background: linear-gradient(100deg, #e3f7ef 0%, #f2fbf7 32%, #f3f1ff 66%, #e4dfff 100%);
 }
 
 @keyframes fade-up {
@@ -127,7 +149,7 @@ body {
 
 /* Subtle SaaS background gradients */
 .gradient-hero {
-  background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.06) 0%, rgba(248, 250, 252, 0) 70%);
+  background: radial-gradient(circle at 50% 0%, rgba(91, 61, 245, 0.06) 0%, rgba(248, 250, 252, 0) 70%);
 }
 
 .glow-effect {
@@ -141,7 +163,7 @@ body {
   left: 10%;
   right: 10%;
   bottom: -20%;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
+  background: radial-gradient(circle, rgba(91, 61, 245, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
   z-index: -1;
   filter: blur(40px);
 }

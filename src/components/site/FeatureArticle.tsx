@@ -20,7 +20,7 @@ export function FeatureArticle({ page, actions, cta }: Props) {
     <>
       <SiteHeader />
       <main>
-        <section className="border-b border-slate-200 bg-soft-hero">
+        <section className="bg-soft-hero">
           <Container className="py-12 lg:py-16">
             <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
               <Link href="/" className="hover:text-blue-700">Trang chủ</Link>
@@ -84,7 +84,7 @@ export function FeatureArticle({ page, actions, cta }: Props) {
         </section>
 
         {related.length > 0 && (
-          <section className="border-t border-slate-200 bg-slate-50 py-16">
+          <section className="bg-soft-section py-16">
             <Container>
               <SectionHeading title="Tính năng liên quan" />
               <ul className="mt-8 grid gap-4 md:grid-cols-2">

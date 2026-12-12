@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { HeroVisual } from "@/components/site/HeroVisual";
 import { SiteHeader } from "@/components/site/SiteHeader";
-import { Container, CtaBand, PrimaryCta, ScreenshotFrame, SectionHeading, reveal } from "@/components/site/blocks";
+import { Container, CtaBand, PrimaryCta, SectionHeading, reveal } from "@/components/site/blocks";
 import { FEATURES, featureHref } from "@/content/features";
 import { HOME } from "@/content/home";
 import { TOOL_NAV } from "@/lib/site";
@@ -20,9 +21,9 @@ export default function HomePage() {
     <>
       <SiteHeader />
       <main>
-        <section className="border-b border-slate-200 bg-soft-hero">
-          <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1fr_1.15fr] lg:py-20">
-            <div className="anim-fade-up">
+        <section className="overflow-x-clip bg-soft-hero">
+          <Container className="grid items-center gap-14 py-16 lg:grid-cols-[1fr_1.15fr] lg:pb-0 lg:pt-10">
+            <div className="anim-fade-up lg:pb-16">
               <h1 className="text-[34px] font-semibold leading-[1.2] tracking-tight text-slate-900 sm:text-[42px]">{HOME.heading}</h1>
               <p className="mt-5 text-[18px] leading-relaxed text-slate-600">{HOME.lead}</p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -43,8 +44,8 @@ export default function HomePage() {
                 ))}
               </ul>
             </div>
-            <div className="anim-fade-up" style={{ "--delay": "150ms" } as React.CSSProperties}>
-              <ScreenshotFrame shot={HOME.heroImage} priority />
+            <div className="anim-fade-up lg:self-end" style={{ "--delay": "150ms" } as React.CSSProperties}>
+              <HeroVisual shot={HOME.heroImage} />
             </div>
           </Container>
         </section>
@@ -75,7 +76,7 @@ export default function HomePage() {
           </Container>
         </section>
 
-        <section className="border-y border-slate-200 bg-slate-50 py-20">
+        <section className="bg-soft-section py-20">
           <Container>
             <SectionHeading title={HOME.stepsTitle} />
             <ol className="mt-12 grid gap-8 md:grid-cols-3">
@@ -112,7 +113,7 @@ export default function HomePage() {
           </Container>
         </section>
 
-        <section className="border-t border-slate-200 bg-slate-50 py-20">
+        <section className="bg-soft-section py-20">
           <Container>
             <SectionHeading title={HOME.toolsTitle} lead={HOME.toolsLead} />
             <ul className="mt-10 grid gap-4 md:grid-cols-3">

@@ -4,7 +4,7 @@ import { Container } from "./blocks";
 /** Text-only page header with breadcrumb, used by support pages. */
 export function PageIntro({ crumb, title, lead }: { crumb: string; title: string; lead: string }) {
   return (
-    <section className="border-b border-slate-200 bg-soft-hero">
+    <section className="bg-soft-hero">
       <Container className="py-12 lg:py-16">
         <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
           <Link href="/" className="hover:text-blue-700">Trang chủ</Link>

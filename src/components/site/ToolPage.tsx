@@ -22,7 +22,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <SiteHeader />
       <main>
-        <section className="border-b border-slate-200 bg-soft-hero print:hidden">
+        <section className="bg-soft-hero print:hidden">
           <Container className="py-10 lg:py-12">
             <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
               <Link href="/" className="hover:text-blue-700">Trang chủ</Link>
@@ -38,7 +38,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
           <Container className="print:max-w-none print:p-0">{tool}</Container>
         </section>
 
-        <section className="border-t border-slate-200 bg-slate-50 py-16 print:hidden">
+        <section className="bg-soft-section py-16 print:hidden">
           <Container className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="text-[24px] font-semibold text-slate-900">Cách dùng</h2>

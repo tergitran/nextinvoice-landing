@@ -3,7 +3,7 @@ import { Container } from "./blocks";
 
 export function FeatureListSection({ list }: { list: FeatureList }) {
   return (
-    <section className="border-t border-slate-200 bg-slate-50 py-16">
+    <section className="bg-soft-section py-16">
       <Container>
         <h2 className="text-[24px] font-semibold text-slate-900 sm:text-[28px]">{list.title}</h2>
         {list.intro && <p className="mt-3 max-w-3xl text-[16px] leading-relaxed text-slate-600">{list.intro}</p>}

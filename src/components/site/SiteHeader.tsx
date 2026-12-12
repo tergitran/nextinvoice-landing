@@ -87,7 +87,7 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white print:hidden">
+    <header className="sticky top-0 z-50 bg-white shadow-[0_2px_16px_-4px_rgba(15,23,42,0.08)] print:hidden">
       <nav
         ref={navRef}
         onPointerEnter={cancelClose}
@@ -107,7 +107,7 @@ export function SiteHeader() {
             <li key={d.key} className="relative h-full" onPointerEnter={(e) => hoverOpen(e, d.key)}>
               <MenuTrigger label={d.label} active={open === d.key} onClick={() => toggle(d.key)} />
               {open === d.key && (
-                <div className="anim-menu-in absolute left-0 top-full mt-px w-[360px] rounded-b-xl border border-t-0 border-slate-200 bg-white p-3 shadow-lg">
+                <div className="anim-menu-in absolute left-0 top-full mt-2 w-[360px] rounded-xl bg-white p-3 shadow-[0_18px_40px_-12px_rgba(15,23,42,0.18)] ring-1 ring-slate-900/5">
                   <NavLinks items={d.items} />
                 </div>
               )}
@@ -144,7 +144,7 @@ export function SiteHeader() {
 
 function ProductPanel() {
   return (
-    <div className="anim-menu-in absolute inset-x-4 top-full mt-px hidden rounded-b-xl border border-t-0 border-slate-200 bg-white shadow-lg sm:inset-x-6 lg:inset-x-8 xl:block">
+    <div className="anim-menu-in absolute inset-x-4 top-full mt-2 hidden rounded-xl bg-white shadow-[0_18px_40px_-12px_rgba(15,23,42,0.18)] ring-1 ring-slate-900/5 sm:inset-x-6 lg:inset-x-8 xl:block">
       <div className="grid grid-cols-[1fr_300px]">
         <ul className="grid grid-cols-2 gap-1 p-4">
           {FEATURES.map((f) => (
@@ -159,7 +159,7 @@ function ProductPanel() {
             </li>
           ))}
         </ul>
-        <Link href="/tien-ich-chrome" className="group rounded-br-xl border-l border-slate-200 bg-slate-50 p-6 hover:bg-blue-50/60">
+        <Link href="/tien-ich-chrome" className="group rounded-r-xl border-l border-slate-200 bg-slate-50 p-6 hover:bg-blue-50/60">
           <chromeExtension.icon className="h-5 w-5 text-blue-600" aria-hidden />
           <p className="mt-3 text-[15px] font-semibold text-slate-900">{chromeExtension.navLabel}</p>
           <p className="mt-2 text-sm leading-relaxed text-slate-600">{chromeExtension.navDescription}</p>
@@ -216,7 +216,7 @@ function MobileMenu() {
     ...DROPDOWNS.map((d) => ({ label: d.label, items: d.items })),
   ];
   return (
-    <div className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 pb-6 xl:hidden">
+    <div className="max-h-[calc(100vh-4rem)] overflow-y-auto bg-white px-4 pb-6 xl:hidden">
       {groups.map((g) => (
         <div key={g.label}>
           <p className="pt-5 text-xs font-semibold uppercase tracking-wide text-slate-500">{g.label}</p>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/logo";
+import { RevealObserver } from "./RevealObserver";
 import { chromeExtension } from "@/content/chrome-extension";
 import { FEATURES, featureHref } from "@/content/features";
 import { SOLUTIONS, solutionHref } from "@/content/solutions";
@@ -13,7 +14,7 @@ export function SiteFooter() {
   ].filter(Boolean) as string[];
 
   return (
-    <footer className="border-t border-slate-200 bg-slate-50 text-sm text-slate-600 print:hidden">
+    <footer className="bg-slate-50 text-sm text-slate-600 print:hidden">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <Link href="/" aria-label="Next Invoice, trang chủ">
@@ -74,6 +75,8 @@ export function SiteFooter() {
           © Next Invoice
         </p>
       </div>
+      {/* Rendered with each page, not the root layout, so it starts only after the page content has hydrated. */}
+      <RevealObserver />
     </footer>
   );
 }

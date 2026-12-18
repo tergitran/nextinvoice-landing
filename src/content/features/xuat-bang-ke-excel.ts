@@ -47,16 +47,16 @@ export const xuatBangKeExcel: FeaturePage = {
   navDescription: "Danh sách hóa đơn theo cột của Cổng Thuế và bảng kê chi tiết từng dòng hàng hóa",
   metaTitle: "Xuất bảng kê hóa đơn điện tử ra Excel",
   metaDescription:
-    "Lọc hóa đơn mua vào, bán ra theo ngày, trạng thái, mã số thuế rồi xuất Excel: danh sách 20 cột theo Cổng Thuế hoặc bảng kê chi tiết hàng hóa, dịch vụ 29 cột.",
+    "Lọc hóa đơn mua vào, bán ra theo ngày, trạng thái, mã số thuế rồi xuất Excel chạy nền tới hàng chục nghìn hóa đơn: danh sách 20 cột theo Cổng Thuế, bảng kê chi tiết 29 cột hoặc mẫu tùy chỉnh cột lưu sẵn.",
   heading: "Xuất bảng kê hóa đơn ra Excel, chi tiết đến từng dòng hàng hóa",
   lead:
-    "Lọc đúng nhóm hóa đơn cần làm, rồi xuất một trong hai mẫu: danh sách hóa đơn theo cột của Cổng Thuế, hoặc bảng kê chi tiết từng mặt hàng với số lượng, đơn giá và thuế suất.",
+    "Lọc đúng nhóm hóa đơn cần làm, rồi xuất mẫu chuẩn của Cổng Thuế hoặc tự chọn cột và lưu thành mẫu riêng. Lượt xuất lớn chạy nền trên máy chủ và tự tải về khi hoàn tất.",
   heroImage: shot("invoice-list", "Danh sách hóa đơn mua vào với bộ lọc và nút xuất Excel"),
   blocks: [
     {
       title: "Lọc trước, xuất sau",
       paragraphs: [
-        "File Excel xuất ra đúng theo bộ lọc đang áp dụng trên danh sách hóa đơn mua vào hoặc bán ra.",
+        "File Excel xuất ra đúng theo bộ lọc đang áp dụng trên danh sách hóa đơn mua vào hoặc bán ra. Trước khi xuất, nếu khoảng ngày chọn vẫn còn phần chưa đồng bộ đủ từ Cổng Thuế, hệ thống cảnh báo để bạn chọn đồng bộ bổ sung hoặc vẫn tiếp tục xuất.",
       ],
       points: [
         "Khoảng ngày lập hóa đơn",
@@ -64,7 +64,7 @@ export const xuatBangKeExcel: FeaturePage = {
         "Kết quả kiểm tra của cơ quan thuế, ví dụ đã cấp mã, nhận không mã, có mã từ máy tính tiền",
         "Mã số thuế người bán, mã số thuế người mua",
         "Nhà cung cấp hóa đơn điện tử của người bán",
-        "Tìm theo số hóa đơn, tên hoặc mã số thuế",
+        "Tìm theo số hóa đơn, tên, mã số thuế hoặc trường bổ sung",
       ],
     },
     {
@@ -83,6 +83,14 @@ export const xuatBangKeExcel: FeaturePage = {
         "Khuyến mại",
         "Chiết khấu thương mại",
         "Ghi chú, diễn giải",
+        "Hàng hóa đặc trưng (số khung, số máy, thông tin vận chuyển)",
+      ],
+    },
+    {
+      title: "Tùy chỉnh cột và lưu mẫu xuất theo doanh nghiệp",
+      paragraphs: [
+        "Ngoài 2 mẫu mặc định của Cổng Thuế, bạn có thể chọn, sắp xếp lại, đổi tên tiêu đề cột (như ngày ký số, số tài khoản/ngân hàng người bán, mã khách hàng, số tiền bằng chữ, các thuế suất...) và bật tắt dòng tiêu đề đầu trang.",
+        "Các trường chỉ có trong file XML gốc sẽ được tự động trích xuất khi bạn đưa vào mẫu. Lượt xuất lớn tới 50.000 hóa đơn (tổng hợp) và 30.000 hóa đơn (chi tiết) chạy nền qua hàng đợi để không làm treo trình duyệt.",
       ],
     },
   ],

@@ -43,9 +43,15 @@ export const quanLyNhieuMaSoThue: FeaturePage = {
       image: shot("dashboard", "Màn hình tổng quan với số liệu mua vào, bán ra và thuế GTGT"),
     },
     {
+      title: "Đính kèm chứng từ và quản lý dung lượng lưu trữ",
+      paragraphs: [
+        "Mỗi hóa đơn có thể đính kèm thêm tệp chứng từ (PDF, hình ảnh) và xem trước trực tiếp trên trình duyệt. Trong trang Lưu trữ, bạn theo dõi dung lượng đã dùng cho XML, PDF gốc và tệp đính kèm theo từng mã số thuế, đồng thời dọn dẹp các file đệm khi cần.",
+      ],
+    },
+    {
       title: "Một ví hạn mức cho mọi mã số thuế",
       paragraphs: [
-        "Hạn mức hóa đơn nằm ở cấp tài khoản, không chia theo từng mã số thuế. Mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức, bất kể thuộc doanh nghiệp nào. Số dư hạn mức hiển thị ngay trên màn hình tổng quan.",
+        "Hạn mức hóa đơn nằm ở cấp tài khoản, không chia theo từng mã số thuế. Mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức, bất kể thuộc doanh nghiệp nào. Số dư hạn mức hiển thị ngay trên thanh bên và màn hình tổng quan; ngoài ra hệ thống hỗ trợ gói không giới hạn số hóa đơn theo trần dung lượng lưu trữ.",
       ],
     },
   ],

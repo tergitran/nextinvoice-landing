@@ -62,14 +62,14 @@ export const SOLUTIONS: SolutionPage[] = [
       },
       {
         when: "Trước khi kê khai",
-        title: "Rà soát nhà cung cấp",
-        body: "Dán danh sách mã số thuế người bán để xem trạng thái hoạt động của tất cả trong một lần.",
+        title: "Rà soát nhà cung cấp và rủi ro hóa đơn",
+        body: "Dán danh sách mã số thuế người bán để kiểm tra trạng thái hoạt động hàng loạt, hoặc kiểm tra rủi ro từng hóa đơn về chữ ký số và đối chiếu Cổng Thuế.",
         feature: "kiem-tra-ma-so-thue",
       },
       {
         when: "Cuối kỳ",
         title: "Xuất bảng kê và lưu hồ sơ",
-        body: "Xuất danh sách hóa đơn hoặc bảng kê chi tiết hàng hóa ra Excel. Tải XML và PDF gốc của cả kỳ để lưu trữ.",
+        body: "Xuất danh sách hóa đơn hoặc bảng kê chi tiết hàng hóa theo mẫu Cổng Thuế hoặc mẫu tùy chỉnh cột. Tải XML và PDF gốc dạng ZIP, kèm file Excel liệt kê rõ các hóa đơn chưa tải được nếu có.",
         feature: "tai-hoa-don-goc",
       },
       {
@@ -121,7 +121,7 @@ export const SOLUTIONS: SolutionPage[] = [
       {
         when: "Cuối kỳ",
         title: "Làm lần lượt từng doanh nghiệp",
-        body: "Chọn doanh nghiệp ở thanh trên cùng, lọc hóa đơn của kỳ, xuất bảng kê Excel và tải XML. Xong thì chọn doanh nghiệp tiếp theo từ cùng danh sách, không phải đăng xuất hay đăng nhập lại.",
+        body: "Chọn doanh nghiệp ở thanh trên cùng, lọc hóa đơn của kỳ, xuất bảng kê Excel theo mẫu tùy chỉnh và tải ZIP XML/PDF gốc. Xong thì chọn doanh nghiệp tiếp theo từ cùng danh sách, không phải đăng xuất hay đăng nhập lại.",
         feature: "xuat-bang-ke-excel",
       },
       {

@@ -9,16 +9,17 @@ export const taiHoaDonGoc: FeaturePage = {
   navDescription: "XML lưu sẵn từ Cổng Thuế, PDF lấy từ trang tra cứu của nhà cung cấp hóa đơn",
   metaTitle: "Tải file XML và PDF gốc của hóa đơn điện tử",
   metaDescription:
-    "Lưu file XML gốc từ Cổng Thuế cho từng hóa đơn và tải PDF bản gốc từ trang tra cứu của Viettel, VNPT, MISA, BKAV, EasyInvoice và nhiều nhà cung cấp khác. Tải lẻ hoặc cả lô dạng ZIP.",
+    "Lưu file XML gốc từ Cổng Thuế cho từng hóa đơn và tải PDF bản gốc từ trang tra cứu của Viettel, VNPT, MISA, BKAV, EasyInvoice, EFY và nhiều nhà cung cấp khác. Tải lẻ hoặc cả lô dạng ZIP kèm báo cáo Excel.",
   heading: "Tải file XML và PDF gốc của hóa đơn, từng tờ hoặc cả lô",
   lead:
-    "XML được tải từ Cổng Thuế và lưu sẵn cho mỗi hóa đơn. PDF bản gốc được lấy từ trang tra cứu của đơn vị phát hành, bạn không phải mở từng website và nhập mã tra cứu bằng tay.",
+    "XML được tải từ Cổng Thuế và lưu sẵn cho mỗi hóa đơn. PDF bản gốc được lấy từ trang tra cứu của đơn vị phát hành và lưu trữ đám mây, bạn không phải mở từng website và nhập mã tra cứu bằng tay.",
   heroImage: shot("original-pdf", "Các thao tác xuất Excel, tải PDF gốc và tải XML trên danh sách hóa đơn"),
   blocks: [
     {
-      title: "XML gốc lưu sẵn cho từng hóa đơn",
+      title: "XML gốc lưu sẵn, tải hàng loạt dạng ZIP kèm báo cáo Excel",
       paragraphs: [
-        "Sau khi đồng bộ, file XML của hóa đơn được tải từ Cổng Thuế và lưu trên hệ thống. Bạn tải lẻ từ màn hình chi tiết hóa đơn, hoặc chọn nhiều hóa đơn để tải về một file ZIP.",
+        "Sau khi đồng bộ, file XML của hóa đơn được tải từ Cổng Thuế và lưu trên hệ thống. Bạn tải lẻ từ màn hình hóa đơn, hoặc xuất hàng loạt tới 20.000 hóa đơn mỗi lượt qua hàng đợi chạy nền.",
+        "Nếu trong khoảng thời gian xuất có hóa đơn chưa đồng bộ xong XML, tải bị lỗi hoặc không tồn tại XML trên Cổng Thuế, bạn vẫn có thể chọn xuất ngay. File ZIP tải về gồm toàn bộ XML hợp lệ kèm file Excel liệt kê rõ từng hóa đơn không tải được và nguyên nhân cụ thể.",
       ],
     },
     {
@@ -29,30 +30,30 @@ export const taiHoaDonGoc: FeaturePage = {
       ],
     },
     {
-      title: "PDF gốc lấy từ trang tra cứu của nhà cung cấp",
+      title: "PDF gốc lấy từ trang tra cứu và lưu đệm trên đám mây",
       paragraphs: [
-        "Hệ thống nhận diện đơn vị cung cấp hóa đơn điện tử cho người bán, rồi lấy file PDF từ trang tra cứu tương ứng. Với trang tra cứu có captcha, hệ thống tự nhận dạng captcha.",
+        "Hệ thống nhận diện đơn vị cung cấp hóa đơn điện tử cho người bán, tự nhận dạng captcha để lấy file PDF từ trang tra cứu tương ứng. PDF sau khi tải được lưu đệm trên kho lưu trữ đám mây để các lần xem và tải lại mở ngay lập tức.",
       ],
     },
     {
       title: "Tải PDF hàng loạt, có file báo cáo kết quả",
       paragraphs: [
-        "Chọn nhiều hóa đơn và tải PDF gốc một lần. File ZIP tải về có kèm một file Excel ghi kết quả của từng hóa đơn: tải được hay không, và lý do nếu không tải được.",
+        "Chọn nhiều hóa đơn và tải PDF gốc một lần. Nếu khoảng thời gian lọc chưa đồng bộ đủ, hệ thống cảnh báo để bạn chọn đồng bộ bổ sung hoặc vẫn tiếp tục xuất. File ZIP tải về có kèm một file Excel ghi kết quả từng hóa đơn: tải được hay không, và mã tra cứu cùng đường dẫn tra cứu thủ công nếu chưa tải tự động được.",
       ],
     },
     {
       title: "Bản in dựng từ dữ liệu XML",
       paragraphs: [
-        "Khi cần xem nhanh hoặc in, hệ thống dựng hóa đơn từ dữ liệu XML theo mẫu nền trống đồng, có mã QR. Đây là bản thể hiện từ dữ liệu, không thay thế file PDF do người bán phát hành.",
+        "Khi cần xem nhanh hoặc in hàng loạt theo mẫu bản thể hiện của Cục Thuế, hệ thống dựng hóa đơn từ dữ liệu XML theo mẫu nền trống đồng, có mã QR. Đây là bản thể hiện từ dữ liệu, không thay thế file PDF do người bán phát hành.",
       ],
       image: shot("invoice-detail", "Màn hình chi tiết hóa đơn với các nút tải XML và PDF"),
     },
   ],
   lists: [
     {
-      title: "Đơn vị đang hỗ trợ tải PDF gốc",
+      title: "Đơn vị đang hỗ trợ tải PDF gốc tự động",
       intro:
-        "Danh sách được bổ sung dần. Khi trang tra cứu của một đơn vị thay đổi hoặc tạm ngừng, việc tải PDF từ đơn vị đó có thể bị gián đoạn.",
+        "Danh sách được bổ sung dần. Với các đơn vị chưa hỗ trợ tải tự động (như Grab, FAST, PVOIL, TS24, Vietcombank, VININVOICE, Hóa đơn 30s...), hệ thống vẫn hiển thị mã tra cứu, đường dẫn cổng tra cứu và hướng dẫn trong bảng kết quả.",
       groups: [
         {
           label: "Nhà cung cấp hóa đơn điện tử",
@@ -62,22 +63,19 @@ export const taiHoaDonGoc: FeaturePage = {
             "MISA meInvoice",
             "BKAV eHoadon",
             "EasyInvoice (Softdreams)",
-            "FAST e-Invoice",
+            "EFY iHOADON",
             "Thái Sơn E-Invoice",
-            "CyberBill (CyberLotus)",
+            "CyberLotus (CyberBill)",
             "M-INVOICE",
             "MatBao Invoice",
             "WIN-INVOICE",
             "VietInvoice",
             "SmartSign",
-            "MS-INVOICE",
-            "VININVOICE",
-            "VIN-HOADON",
-            "NGP INVOICE",
+            "VIN-HOADON (Visnam)",
+            "NGP INVOICE (Ngô Gia Phát)",
             "KK VAT",
             "VN-Invoice",
             "eVAT (TTL)",
-            "TS24",
             "T-VAN HILO",
             "Sapo",
           ],
@@ -85,11 +83,9 @@ export const taiHoaDonGoc: FeaturePage = {
         {
           label: "Người bán tự phát hành hóa đơn",
           items: [
-            "Grab",
-            "Be",
             "Petrolimex",
-            "PVOIL",
             "VETC",
+            "Be",
             "Bách Hóa Xanh",
             "Thế Giới Di Động / Điện Máy Xanh",
           ],

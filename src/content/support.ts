@@ -55,7 +55,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     items: [
       {
         q: "Hạn mức được tính thế nào?",
-        a: "Mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức. Đồng bộ lại khoảng ngày cũ không trừ thêm cho hóa đơn đã có. Lượt đồng bộ bị lỗi giữa chừng không lưu hóa đơn nào và không trừ hạn mức.",
+        a: "Với tài khoản dùng ví hạn mức, mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức; đồng bộ lại khoảng ngày cũ không trừ thêm cho hóa đơn đã có, và lượt đồng bộ lỗi giữa chừng không trừ hạn mức. Ngoài ra hệ thống còn hỗ trợ gói không giới hạn số hóa đơn theo trần dung lượng lưu trữ.",
       },
       {
         q: "Hết hạn mức thì chuyện gì xảy ra?",
@@ -67,17 +67,22 @@ export const FAQ_GROUPS: FaqGroup[] = [
     title: "File gốc và bảng kê",
     items: [
       {
+        q: "Khi xuất hàng loạt XML mà có hóa đơn lỗi hoặc chưa đồng bộ thì sao?",
+        a: "Nếu khoảng thời gian chọn chưa đồng bộ đủ, hệ thống cảnh báo để bạn chọn đồng bộ bổ sung hoặc xuất ngay. Khi xuất ngay hoặc khi có hóa đơn không tồn tại XML gốc trên Cổng Thuế hay tải bị lỗi, file ZIP vẫn đóng gói toàn bộ XML hợp lệ và đính kèm một file Excel liệt kê rõ từng hóa đơn không tải được cùng nguyên nhân.",
+        link: { href: "/tinh-nang/tai-hoa-don-goc", label: "Tải XML và PDF gốc" },
+      },
+      {
         q: "Vì sao một số hóa đơn không có file XML?",
-        a: "Cổng Thuế không lưu hồ sơ gốc của một số hóa đơn, thường là hóa đơn máy tính tiền, xăng dầu, viễn thông và điện. Fintra ghi lại lý do Cổng Thuế trả về để bạn biết cần lấy file ở trang của người bán.",
+        a: "Cổng Thuế không lưu hồ sơ gốc của một số hóa đơn, thường là hóa đơn máy tính tiền, xăng dầu, viễn thông và điện. Fintra ghi lại lý do Cổng Thuế trả về và vẫn cho phép xuất hàng loạt các hóa đơn còn lại.",
         link: { href: "/tinh-nang/tai-hoa-don-goc", label: "Tải XML và PDF gốc" },
       },
       {
         q: "Vì sao có hóa đơn không tải được PDF gốc?",
-        a: "PDF gốc được lấy từ trang tra cứu của nhà cung cấp hóa đơn điện tử. Nếu nhà cung cấp chưa được hỗ trợ, hoặc trang tra cứu của họ thay đổi hay tạm ngừng, file đó sẽ không tải được. Kết quả tải hàng loạt ghi rõ từng trường hợp.",
+        a: "PDF gốc được lấy từ trang tra cứu của nhà cung cấp hóa đơn điện tử. Nếu nhà cung cấp chưa được hỗ trợ tự động, hoặc trang tra cứu của họ thay đổi hay tạm ngừng, file đó sẽ không tải được. Kết quả tải hàng loạt ghi rõ từng trường hợp kèm mã tra cứu và đường dẫn để bạn mở nhanh.",
       },
       {
         q: "File Excel có nhập thẳng vào phần mềm kế toán được không?",
-        a: "Fintra chưa có mẫu nhập liệu riêng cho từng phần mềm kế toán. File xuất ra gồm danh sách hóa đơn theo cột của Cổng Thuế và bảng kê chi tiết đến từng dòng hàng hóa, số tiền giữ dạng số. Bạn có thể ghép các cột này vào mẫu nhập liệu của phần mềm đang dùng.",
+        a: "Fintra cung cấp 2 mẫu chuẩn theo Cổng Thuế (20 cột và 29 cột) và cho phép tùy chỉnh thứ tự, tên cột rồi lưu thành mẫu riêng theo từng doanh nghiệp. Bạn có thể sắp xếp các cột khớp với mẫu nhập liệu của phần mềm kế toán đang dùng.",
         link: { href: "/tinh-nang/xuat-bang-ke-excel", label: "Xuất bảng kê Excel" },
       },
     ],
@@ -116,14 +121,14 @@ export const SECURITY_SECTIONS: SecuritySection[] = [
     title: "Dữ liệu hóa đơn được lưu thế nào",
     paragraphs: [
       "Dữ liệu Cổng Thuế trả về được lưu nguyên văn, tách riêng với các thông tin kỹ thuật của hệ thống, để có thể đối chiếu lại đúng như lúc tải về.",
-      "File XML được lưu trên kho lưu trữ đám mây Cloudflare R2. Khi bạn tải file, hệ thống cấp một đường dẫn tải có hiệu lực trong thời gian ngắn.",
+      "File XML, PDF gốc lưu đệm và tệp chứng từ đính kèm được lưu trên kho lưu trữ đám mây Cloudflare R2. Khi bạn tải file, hệ thống cấp một đường dẫn tải có hiệu lực trong thời gian ngắn. Bạn có thể xem dung lượng đã dùng theo từng mã số thuế và xóa các file đệm trong trang Lưu trữ.",
       "Dữ liệu thuộc về từng tài khoản Fintra. Nếu cùng một mã số thuế được thêm ở hai tài khoản khác nhau, hai bên không xem được dữ liệu của nhau.",
     ],
   },
   {
     title: "Khi bạn xóa một mã số thuế",
     paragraphs: [
-      "Hóa đơn, chi tiết hàng hóa và file XML của mã số thuế đó bị xóa khỏi cơ sở dữ liệu và kho lưu trữ. Lịch sử các lượt đồng bộ được giữ lại để đối chiếu hạn mức đã trừ.",
+      "Hóa đơn, chi tiết hàng hóa, file XML, PDF gốc và tệp đính kèm của mã số thuế đó bị xóa khỏi cơ sở dữ liệu và kho lưu trữ. Lịch sử các lượt đồng bộ được giữ lại để đối chiếu hạn mức đã trừ.",
     ],
   },
   {

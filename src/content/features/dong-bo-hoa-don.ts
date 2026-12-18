@@ -28,10 +28,10 @@ export const dongBoHoaDon: FeaturePage = {
       ],
     },
     {
-      title: "Khoảng ngày tùy chọn, tiến độ hiển thị theo từng tháng",
+      title: "Theo dõi độ phủ đồng bộ, chỉ lấy khoảng ngày còn thiếu",
       paragraphs: [
-        "Mặc định là 7 ngày gần nhất. Bạn có thể chọn nhanh theo tháng, quý, nửa năm hoặc nhập ngày bắt đầu và kết thúc. Khoảng ngày dài được quét lần lượt từng tháng.",
-        "Lượt đồng bộ chạy ngầm trên máy chủ. Bạn vẫn chuyển sang trang khác được. Thanh tiến độ ở cuối màn hình cho biết đang quét tháng nào, đã tìm thấy bao nhiêu hóa đơn, và có nút dừng khi cần.",
+        "Mặc định là 7 ngày gần nhất. Bạn có thể chọn nhanh theo tháng, quý, nửa năm hoặc nhập ngày bắt đầu và kết thúc. Hệ thống ghi nhận các khoảng ngày đã đồng bộ theo từng tháng và từng loại hóa đơn.",
+        "Khi đồng bộ lại một khoảng thời gian rộng, Fintra tự bỏ qua những giai đoạn đã đồng bộ đủ trước đó và chỉ quét phần còn thiếu cùng cửa sổ 7 ngày gần nhất để đón hóa đơn gửi chậm. Lượt đồng bộ chạy ngầm trên máy chủ với thanh tiến độ theo từng tháng.",
       ],
     },
     {
@@ -42,12 +42,12 @@ export const dongBoHoaDon: FeaturePage = {
       ],
     },
     {
-      title: "Chi tiết hàng hóa và file XML được lấy tiếp sau khi đồng bộ",
+      title: "Chi tiết hàng hóa và file XML được nạp độc lập, tự ưu tiên khi xuất",
       paragraphs: [
-        "Danh sách trên Cổng Thuế chỉ có thông tin tổng của hóa đơn. Sau khi lưu, hệ thống lấy tiếp bảng kê hàng hóa, dịch vụ của từng hóa đơn và tải file XML gốc về lưu trữ.",
-        "Mỗi hóa đơn có trạng thái riêng để bạn biết đã đủ dữ liệu hay chưa. Hóa đơn gặp lỗi tạm thời được thử lại tối đa 3 lần trước khi chuyển sang Thất bại; khi đó bạn có thể bấm đồng bộ lại.",
+        "Danh sách trên Cổng Thuế chỉ có thông tin tổng của hóa đơn. Sau khi lưu, hệ thống tách riêng tiến trình lấy chi tiết hàng hóa và tải file XML gốc về lưu trữ.",
+        "Khi bạn xuất bảng kê chi tiết hoặc tải XML mà vẫn còn hóa đơn đang chờ nạp, Fintra tự ưu tiên xử lý ngay các hóa đơn đó kèm thanh tiến độ trực tiếp. Hóa đơn lỗi tạm thời có thể bấm Thử lại hàng loạt trong một lần.",
       ],
-      points: ["Nạp chi tiết", "Nạp XML", "Đã hoàn tất", "Thất bại"],
+      points: ["Chờ đồng bộ chi tiết", "Chờ đồng bộ XML", "Đã hoàn tất", "Cần thử lại"],
     },
     {
       title: "Lịch sử từng lượt và cách trừ hạn mức",

@@ -51,7 +51,7 @@ export const SOLUTIONS: SolutionPage[] = [
       {
         when: "Mỗi ngày",
         title: "Hóa đơn mới tự về",
-        body: "Hệ thống đồng bộ mỗi đêm, lấy hóa đơn phát sinh từ đầu ngày hôm trước. Chi tiết hàng hóa và file XML được lấy tiếp ngay sau đó.",
+        body: "Khi bạn bật lịch, Fintra lấy hóa đơn mới hằng ngày, sau đó tải chi tiết hàng hóa và file XML nếu có.",
         feature: "dong-bo-hoa-don",
       },
       {

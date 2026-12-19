@@ -6,13 +6,13 @@ export const HOME = {
   metaTitle: "Fintra: Đồng bộ và quản lý hóa đơn điện tử từ Cổng Thuế",
   metaDescription:
     "Fintra lấy hóa đơn mua vào, bán ra từ Cổng hóa đơn điện tử của Tổng cục Thuế, kèm chi tiết hàng hóa và file XML gốc. Xuất bảng kê Excel tùy chỉnh cột, tải XML/PDF gốc hàng loạt, kiểm tra rủi ro hóa đơn và mã số thuế nhà cung cấp.",
-  heading: "Hóa đơn mua vào, bán ra tự về từ Cổng Thuế mỗi ngày",
+  heading: "Đồng bộ hóa đơn mua vào, bán ra từ Cổng Thuế",
   lead:
-    "Fintra đăng nhập Cổng hóa đơn điện tử thay bạn, lấy đủ hóa đơn thường và hóa đơn khởi tạo từ máy tính tiền, kèm chi tiết hàng hóa và file XML gốc. Kế toán chỉ cần lọc, đối chiếu và xuất bảng kê.",
+    "Chọn kỳ cần đối chiếu hoặc bật lịch đồng bộ cho từng mã số thuế. Fintra tập hợp hóa đơn thường và hóa đơn máy tính tiền để bạn kiểm tra chi tiết, tải file gốc và xuất bảng kê Excel.",
   heroPoints: [
     "Dùng trên trình duyệt, không cần cài đặt",
-    "Nhiều mã số thuế trong một tài khoản",
-    "Chỉ trừ hạn mức với hóa đơn mới, đồng bộ lại không tính thêm",
+    "Chuyển giữa các doanh nghiệp trong cùng tài khoản",
+    "Đồng bộ lại hóa đơn đã lưu không tốn thêm hạn mức",
   ],
   heroImage: shot("dashboard", "Màn hình tổng quan Fintra với số liệu hóa đơn mua vào, bán ra"),
 
@@ -22,11 +22,11 @@ export const HOME = {
   featureSummaries: {
     "dong-bo-hoa-don": {
       before: "Đăng nhập, nhập captcha, chọn từng loại hóa đơn và từng khoảng ngày trên Cổng Thuế.",
-      after: "Chọn khoảng ngày và loại hóa đơn một lần. Hệ thống tự nhận diện khoảng thiếu để đồng bộ bổ sung và tự lấy hóa đơn mới mỗi đêm.",
+      after: "Chọn khoảng ngày và loại hóa đơn một lần. Hệ thống tự nhận diện khoảng thiếu để đồng bộ bổ sung và lấy hóa đơn mới khi bạn bật lịch tự động.",
     },
     "tai-hoa-don-goc": {
       before: "Mở trang tra cứu của từng nhà cung cấp hóa đơn, nhập mã tra cứu để lấy từng file PDF.",
-      after: "XML và PDF gốc lưu sẵn trên đám mây. Xuất hàng loạt dạng ZIP kèm file Excel báo cáo rõ từng hóa đơn không tải được hoặc chưa có XML.",
+      after: "Tải XML khi Cổng Thuế có file và PDF gốc từ nhà cung cấp được hỗ trợ. Xuất hàng loạt dạng ZIP kèm file Excel báo cáo rõ từng hóa đơn không tải được hoặc chưa có XML.",
     },
     "xuat-bang-ke-excel": {
       before: "Mở từng hóa đơn để chép lại tên hàng, số lượng, đơn giá, thuế suất vào Excel.",
@@ -38,7 +38,7 @@ export const HOME = {
     },
     "quan-ly-nhieu-ma-so-thue": {
       before: "Đăng xuất, đăng nhập qua lại giữa tài khoản Cổng Thuế của từng doanh nghiệp.",
-      after: "Mọi mã số thuế nằm trong một tài khoản, có số liệu, chứng từ đính kèm, trạng thái kết nối và dung lượng lưu trữ riêng.",
+      after: "Mọi mã số thuế nằm trong một tài khoản, có số liệu, chứng từ đính kèm, trạng thái kết nối và thống kê dung lượng đã dùng.",
     },
   } satisfies Record<string, Summary> as Record<string, Summary>,
   featuresAside:
@@ -56,7 +56,7 @@ export const HOME = {
     },
     {
       title: "Chọn khoảng ngày và đồng bộ",
-      body: "Chọn loại hóa đơn, khoảng ngày rồi bấm đồng bộ. Từ đêm đó, hóa đơn mới được lấy tự động.",
+      body: "Chọn loại hóa đơn, khoảng ngày rồi bấm đồng bộ. Bật lịch tự động nếu bạn muốn lấy hóa đơn mới mỗi ngày.",
     },
   ],
 
@@ -66,7 +66,7 @@ export const HOME = {
       title: "Doanh nghiệp tự làm kế toán",
       body: "Kế toán nội bộ cần có đủ hóa đơn đầu vào, đầu ra mỗi kỳ để đối chiếu với chứng từ và kê khai.",
       points: [
-        "Hóa đơn mới về mỗi sáng, không phải chờ đến cuối kỳ mới tải",
+        "Đặt lịch lấy hóa đơn mới hằng ngày",
         "Bảng kê chi tiết hàng hóa để nhập liệu và đối chiếu",
         "Theo dõi thuế GTGT đầu ra, đầu vào theo tháng, quý, năm",
       ],
@@ -75,7 +75,7 @@ export const HOME = {
       title: "Kế toán dịch vụ, đại lý thuế",
       body: "Một người phụ trách nhiều doanh nghiệp, mỗi doanh nghiệp một tài khoản Cổng Thuế.",
       points: [
-        "Thêm nhiều mã số thuế, không giới hạn số lượng",
+        "Chọn gói theo số mã số thuế đang quản lý",
         "Biết ngay mã số thuế nào cần đăng nhập lại",
         "Hạn mức hóa đơn dùng chung cho mọi mã số thuế",
       ],

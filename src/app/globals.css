@@ -19,6 +19,8 @@
   --color-navy: #12123a;
   --color-mint: #12b886;
   --color-mint-strong: #0b7a59;
+  --color-zalo: #0068ff;
+  --color-messenger: #0866ff;
 
   /* The site styles its primary color with Tailwind's blue-* classes; remap that scale to Fintra Indigo. */
   --color-blue-50: #f3f1ff;
@@ -37,6 +39,41 @@
   --color-emerald-500: #12b886;
   --color-emerald-600: #0e9c72;
   --color-emerald-700: #0b7a59;
+}
+
+.messenger-mark {
+  position: relative;
+  border-radius: 50% 50% 50% 14%;
+  transform: rotate(-8deg);
+}
+
+.messenger-mark::after {
+  content: "";
+  position: absolute;
+  inset: 25% 13%;
+  background: var(--color-messenger);
+  clip-path: polygon(0 82%, 39% 14%, 61% 49%, 100% 17%, 62% 87%, 39% 52%);
+}
+
+@keyframes contact-pulse {
+  0% { transform: scale(1); opacity: 0.45; }
+  55%, 100% { transform: scale(1.5); opacity: 0; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .contact-pulse::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: inherit;
+    background-color: inherit;
+    animation: contact-pulse 3s ease-out infinite;
+  }
+
+  .contact-pulse:nth-child(2)::before { animation-delay: -2s; }
+  .contact-pulse:nth-child(3)::before { animation-delay: -1s; }
 }
 
 /* Custom smooth styling with sticky top compatibility */

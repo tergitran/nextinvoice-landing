@@ -10,16 +10,18 @@ export const CONTACT: {
   legalName: string | null;
   taxCode: string | null;
   address: string | null;
-  hotline: string | null;
+  hotline: string;
   email: string | null;
-  zaloUrl: string | null;
+  zaloUrl: string;
+  messengerUrl: string;
 } = {
   legalName: null,
   taxCode: null,
   address: null,
-  hotline: null,
+  hotline: "0988 095 037",
   email: null,
-  zaloUrl: null,
+  zaloUrl: "https://zalo.me/0988095037",
+  messengerUrl: "https://m.me/fintravn",
 };
 
 export const ACCOUNT_LINKS = {

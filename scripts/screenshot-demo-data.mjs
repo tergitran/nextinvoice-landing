@@ -5,8 +5,7 @@
  * Usage (from landing-page/):  node scripts/screenshot-demo-data.mjs [--remove]
  * Login afterwards at http://localhost:3000/login with the credentials in demo-account.mjs.
  *
- * All companies and tax codes are made up. Invoices are inserted as SYNCED or FAILED so the
- * backend enrich job never calls the tax portal for them. Never point this at a shared database.
+ * Use an isolated local database with PDF prefetch disabled. All companies are fictional.
  */
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
@@ -76,6 +75,14 @@ async function main() {
     data: {
       email: DEMO_EMAIL,
       fullName: "Kế toán Demo",
+      maxTaxAccounts: 10,
+      storageLimitMb: 500,
+      planEntitlements: {
+        create: { packageCode: "QUOTA_5K", orderKind: "QUOTA_PACK", maxTaxAccounts: 10, allowMultiSession: true },
+      },
+      storageGrants: {
+        create: { packageCode: "QUOTA_5K", source: "QUOTA_PACKAGE", storageMb: 500 },
+      },
       passwordHash: await bcrypt.hash(DEMO_PASSWORD, 12),
       quotaWallet: { create: { balance: 8420 } },
     },
@@ -103,7 +110,8 @@ async function main() {
       const billType = rand() < 0.6 ? "PURCHASE" : "SALES";
       const [sellerMst, sellerName] = billType === "PURCHASE" ? pick(SELLERS) : [company.mst, company.name];
       const [buyerMst, buyerName] = billType === "PURCHASE" ? [company.mst, company.name] : pick(BUYERS);
-      const date = new Date(now.getTime() - Math.floor(rand() * 180) * 86400000);
+      const age = Math.floor(rand() * (i < 36 ? now.getDate() : 180));
+      const date = new Date(now.getTime() - age * 86400000);
       const items = Array.from({ length: 1 + Math.floor(rand() * 3) }, (_, k) => {
         const [ten, dvt, price] = pick(GOODS);
         const qty = 1 + Math.floor(rand() * 20);
@@ -114,8 +122,7 @@ async function main() {
       const shdon = String(++invoiceNo);
       const tthai = rand() < 0.9 ? "1" : pick(["2", "3", "6"]);
       const ttxly = billType === "PURCHASE" ? pick(["5", "5", "5", "6", "8"]) : "5";
-      const failed = rand() < 0.03;
-      const noXml = !failed && rand() < 0.05;
+      const noXml = i % 8 === 0;
       await prisma.invoice.create({
         data: {
           taxAccountId: account.id,
@@ -134,15 +141,28 @@ async function main() {
           tgtthue: tax,
           tgtttbso: pre + tax,
           msttcgp: pick(PROVIDERS),
-          status: failed ? "FAILED" : "SYNCED",
+          detailStatus: "COMPLETED",
+          xmlStatus: noXml ? "UNAVAILABLE" : "STORED",
+          xmlBytes: noXml ? null : 24000,
+          pdfStatus: i % 3 ? "STORED" : null,
+          pdfBytes: i % 3 ? 340000 : null,
           rawJson: { nbmst: sellerMst, nbten: sellerName, nmmst: buyerMst, nmten: buyerName, khmshdon: 1, khhdon: "C26TMA", shdon: Number(shdon), tdlap: date.toISOString(), tthai: Number(tthai), ttxly: Number(ttxly), tgtcthue: pre, tgtthue: tax, tgtttbso: pre + tax, dvtte: "VND" },
-          xmlUrl: failed || noXml ? null : `demo/${company.mst}/${shdon}.xml`,
+          xmlUrl: noXml ? null : `demo/${company.mst}/${shdon}.xml`,
           syncMetadata: noXml ? { demo: true, isNoXml: true, noXmlReason: "Không tồn tại hồ sơ gốc của hóa đơn" } : { demo: true },
           searchContent: [shdon, sellerMst, sellerName, buyerMst, buyerName, ...items.map((it) => it.ten)].join(" ").toLowerCase(),
           items: { create: items },
         },
       });
     }
+
+    const xmlFiles = count - Math.ceil(count / 8);
+    const pdfFiles = count - Math.ceil(count / 3);
+    await prisma.storageUsage.createMany({
+      data: [
+        { taxAccountId: account.id, kind: "XML", files: xmlFiles, bytes: xmlFiles * 24000 },
+        { taxAccountId: account.id, kind: "PDF", files: pdfFiles, bytes: pdfFiles * 340000 },
+      ],
+    });
 
     for (let d = 0; d < 6; d++) {
       const day = new Date(now.getTime() - d * 86400000);

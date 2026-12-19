@@ -1,50 +1,72 @@
 {
   "dashboard": {
     "width": 2380,
-    "height": 1440
+    "height": 1440,
+    "version": "89579cce33"
   },
   "invoice-list": {
     "width": 2380,
-    "height": 1400
+    "height": 1400,
+    "version": "c8d89a6549"
   },
   "original-pdf": {
-    "width": 2380,
-    "height": 940
+    "width": 1840,
+    "height": 1296,
+    "version": "c2bd95349b"
   },
   "invoice-detail": {
-    "width": 1860,
-    "height": 1620
+    "width": 2088,
+    "height": 1660,
+    "version": "e7b7d4a4f9"
   },
   "sync-dialog": {
     "width": 1120,
-    "height": 770
+    "height": 958,
+    "version": "d219c2d5e4"
   },
   "tax-accounts": {
     "width": 2380,
-    "height": 840
+    "height": 840,
+    "version": "fab22bbcee"
   },
   "sync-history": {
     "width": 2380,
-    "height": 1400
+    "height": 1400,
+    "version": "d845842954"
   },
   "tax-status": {
     "width": 2380,
-    "height": 1420
+    "height": 1420,
+    "version": "af0e56d2a2"
   },
   "sales-list": {
     "width": 2380,
-    "height": 1400
+    "height": 1400,
+    "version": "aef4833395"
   },
   "account-switcher": {
     "width": 1520,
-    "height": 660
+    "height": 660,
+    "version": "dd5a7bdb49"
   },
   "ext-toolbar": {
     "width": 1174,
-    "height": 589
+    "height": 589,
+    "version": "2a3951b579"
   },
   "ext-captcha": {
     "width": 574,
-    "height": 593
+    "height": 593,
+    "version": "9c9e914c2e"
+  },
+  "storage": {
+    "width": 2380,
+    "height": 1000,
+    "version": "2a13a08792"
+  },
+  "xml-export": {
+    "width": 1072,
+    "height": 784,
+    "version": "33b66a4570"
   }
 }

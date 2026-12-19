@@ -17,7 +17,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Có giới hạn số mã số thuế trong một tài khoản không?",
-        a: "Không. Bạn thêm bao nhiêu mã số thuế cũng được. Hạn mức hóa đơn dùng chung cho tất cả.",
+        a: "Có, tùy gói. Gói miễn phí hỗ trợ một mã số thuế. Một số gói hạn mức cho phép thêm mã số thuế không giới hạn. Với gói có giới hạn, sau khi xóa một mã số thuế, bạn cần chờ 30 ngày để dùng vị trí đó cho mã khác. Bạn có thể thêm lại chính mã vừa xóa trong thời gian chờ.",
         link: { href: "/tinh-nang/quan-ly-nhieu-ma-so-thue", label: "Quản lý nhiều mã số thuế" },
       },
       {
@@ -32,7 +32,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     items: [
       {
         q: "Bao lâu thì hóa đơn mới xuất hiện trên Fintra?",
-        a: "Mỗi đêm hệ thống tự đồng bộ hóa đơn phát sinh từ đầu ngày hôm trước. Nếu cần sớm hơn, bạn bấm đồng bộ và chọn khoảng ngày bất kỳ.",
+        a: "Khi bạn bật đồng bộ tự động, Fintra lấy hóa đơn mới theo lịch của từng mã số thuế đang hoạt động. Nếu cần sớm hơn, bạn bấm đồng bộ và chọn khoảng ngày bất kỳ.",
         link: { href: "/tinh-nang/dong-bo-hoa-don", label: "Đồng bộ hóa đơn" },
       },
       {
@@ -41,7 +41,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Tôi đổi mật khẩu trên Cổng Thuế thì sao?",
-        a: "Hệ thống không đăng nhập được bằng mật khẩu cũ nên sẽ đánh dấu mã số thuế đó cần đăng nhập lại và tạm dừng lịch tự động. Bạn cập nhật mật khẩu mới là dùng tiếp được.",
+        a: "Hệ thống không đăng nhập được bằng mật khẩu cũ nên sẽ đánh dấu mã số thuế đó cần đăng nhập lại và tạm dừng lịch tự động. Bạn cập nhật mật khẩu mới, kết nối lại và kiểm tra lịch tự động.",
       },
       {
         q: "Fintra có lập, sửa hay hủy hóa đơn trên Cổng Thuế không?",
@@ -51,8 +51,13 @@ export const FAQ_GROUPS: FaqGroup[] = [
     ],
   },
   {
-    title: "Hạn mức hóa đơn",
+    title: "Gói, hạn mức và dung lượng",
     items: [
+      {
+        q: "Tôi có thể mua thêm dung lượng riêng không?",
+        a: "Có. Trong mục Gói và dung lượng, chọn Mua thêm ở phần Lưu trữ cloud để xem dung lượng, giá và thời hạn của từng gói. Dung lượng bổ sung dùng cho XML, PDF gốc và chứng từ đính kèm.",
+        link: { href: "/bang-gia#cloud", label: "Xem bảng giá dung lượng" },
+      },
       {
         q: "Hạn mức được tính thế nào?",
         a: "Với tài khoản dùng ví hạn mức, mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức; đồng bộ lại khoảng ngày cũ không trừ thêm cho hóa đơn đã có, và lượt đồng bộ lỗi giữa chừng không trừ hạn mức. Ngoài ra hệ thống còn hỗ trợ gói không giới hạn số hóa đơn theo trần dung lượng lưu trữ.",
@@ -121,7 +126,7 @@ export const SECURITY_SECTIONS: SecuritySection[] = [
     title: "Dữ liệu hóa đơn được lưu thế nào",
     paragraphs: [
       "Dữ liệu Cổng Thuế trả về được lưu nguyên văn, tách riêng với các thông tin kỹ thuật của hệ thống, để có thể đối chiếu lại đúng như lúc tải về.",
-      "File XML, PDF gốc lưu đệm và tệp chứng từ đính kèm được lưu trên kho lưu trữ đám mây Cloudflare R2. Khi bạn tải file, hệ thống cấp một đường dẫn tải có hiệu lực trong thời gian ngắn. Bạn có thể xem dung lượng đã dùng theo từng mã số thuế và xóa các file đệm trong trang Lưu trữ.",
+      "File XML, PDF gốc lưu đệm và tệp chứng từ đính kèm được lưu trên kho lưu trữ đám mây Cloudflare R2. Khi bạn tải file, hệ thống cấp một đường dẫn tải có hiệu lực trong thời gian ngắn. Bạn có thể xem dung lượng đã dùng theo từng mã số thuế và xóa các file đệm trong mục Gói và dung lượng.",
       "Dữ liệu thuộc về từng tài khoản Fintra. Nếu cùng một mã số thuế được thêm ở hai tài khoản khác nhau, hai bên không xem được dữ liệu của nhau.",
     ],
   },

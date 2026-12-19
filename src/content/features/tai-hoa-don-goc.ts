@@ -6,21 +6,22 @@ export const taiHoaDonGoc: FeaturePage = {
   slug: "tai-hoa-don-goc",
   icon: FileDown,
   navLabel: "Tải XML và PDF gốc",
-  navDescription: "XML lưu sẵn từ Cổng Thuế, PDF lấy từ trang tra cứu của nhà cung cấp hóa đơn",
+  navDescription: "XML từ Cổng Thuế, PDF lấy từ trang tra cứu của nhà cung cấp hóa đơn",
   metaTitle: "Tải file XML và PDF gốc của hóa đơn điện tử",
   metaDescription:
-    "Lưu file XML gốc từ Cổng Thuế cho từng hóa đơn và tải PDF bản gốc từ trang tra cứu của Viettel, VNPT, MISA, BKAV, EasyInvoice, EFY và nhiều nhà cung cấp khác. Tải lẻ hoặc cả lô dạng ZIP kèm báo cáo Excel.",
+    "Lưu file XML gốc từ Cổng Thuế khi có hồ sơ và tải PDF bản gốc từ trang tra cứu của Viettel, VNPT, MISA, BKAV, EasyInvoice, EFY và nhiều nhà cung cấp khác. Tải lẻ hoặc cả lô dạng ZIP kèm báo cáo Excel.",
   heading: "Tải file XML và PDF gốc của hóa đơn, từng tờ hoặc cả lô",
   lead:
-    "XML được tải từ Cổng Thuế và lưu sẵn cho mỗi hóa đơn. PDF bản gốc được lấy từ trang tra cứu của đơn vị phát hành và lưu trữ đám mây, bạn không phải mở từng website và nhập mã tra cứu bằng tay.",
-  heroImage: shot("original-pdf", "Các thao tác xuất Excel, tải PDF gốc và tải XML trên danh sách hóa đơn"),
+    "Fintra lấy XML khi Cổng Thuế có hồ sơ gốc và tải PDF từ các nhà cung cấp được hỗ trợ. Khi tải hàng loạt, bạn có thể xem lý do thiếu từng file trong báo cáo Excel.",
+  heroImage: shot("original-pdf", "Danh sách hóa đơn được hỗ trợ tải PDF gốc và các trường hợp cần tra cứu thủ công"),
   blocks: [
     {
-      title: "XML gốc lưu sẵn, tải hàng loạt dạng ZIP kèm báo cáo Excel",
+      title: "Tải XML hàng loạt dạng ZIP kèm báo cáo Excel",
       paragraphs: [
-        "Sau khi đồng bộ, file XML của hóa đơn được tải từ Cổng Thuế và lưu trên hệ thống. Bạn tải lẻ từ màn hình hóa đơn, hoặc xuất hàng loạt tới 20.000 hóa đơn mỗi lượt qua hàng đợi chạy nền.",
+        "Sau khi đồng bộ, Fintra lưu các file XML lấy được từ Cổng Thuế. Bạn tải lẻ từ màn hình hóa đơn, hoặc xuất hàng loạt tới 20.000 hóa đơn mỗi lượt qua hàng đợi chạy nền.",
         "Nếu trong khoảng thời gian xuất có hóa đơn chưa đồng bộ xong XML, tải bị lỗi hoặc không tồn tại XML trên Cổng Thuế, bạn vẫn có thể chọn xuất ngay. File ZIP tải về gồm toàn bộ XML hợp lệ kèm file Excel liệt kê rõ từng hóa đơn không tải được và nguyên nhân cụ thể.",
       ],
+      image: shot("xml-export", "Cảnh báo khoảng ngày còn thiếu khi xuất XML và tùy chọn đồng bộ bổ sung"),
     },
     {
       title: "Hóa đơn không có XML trên Cổng Thuế được ghi rõ lý do",
@@ -46,7 +47,7 @@ export const taiHoaDonGoc: FeaturePage = {
       paragraphs: [
         "Khi cần xem nhanh hoặc in hàng loạt theo mẫu bản thể hiện của Cục Thuế, hệ thống dựng hóa đơn từ dữ liệu XML theo mẫu nền trống đồng, có mã QR. Đây là bản thể hiện từ dữ liệu, không thay thế file PDF do người bán phát hành.",
       ],
-      image: shot("invoice-detail", "Màn hình chi tiết hóa đơn với các nút tải XML và PDF"),
+      image: shot("invoice-detail", "Bản thể hiện hóa đơn và các tùy chọn in"),
     },
   ],
   lists: [

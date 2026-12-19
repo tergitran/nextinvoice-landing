@@ -56,6 +56,7 @@ export function SiteFooter() {
           title="Sản phẩm"
           links={[
             ...FEATURES.map((f) => ({ href: featureHref(f.slug), label: f.navLabel })),
+            { href: "/bang-gia", label: "Bảng giá" },
             { href: "/tien-ich-chrome", label: chromeExtension.navLabel },
           ]}
         />

@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     ...FEATURES.map((f) => featureHref(f.slug)),
+    "/bang-gia",
     "/tien-ich-chrome",
     ...SOLUTIONS.map((s) => solutionHref(s.slug)),
     ...TOOL_NAV.map((t) => t.href),

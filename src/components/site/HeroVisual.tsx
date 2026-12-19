@@ -24,7 +24,7 @@ const CARDS: FloatingCard[] = [
     icon: RefreshCw,
     tone: "bg-emerald-50 text-emerald-600",
     title: "Đồng bộ tự động",
-    detail: "Lấy hóa đơn mới mỗi ngày",
+    detail: "Theo lịch của từng mã số thuế",
     position: "-left-4 top-6",
     wide: "lg:-left-8 lg:top-[72px]",
     fromX: 350,
@@ -34,7 +34,7 @@ const CARDS: FloatingCard[] = [
   {
     icon: ShieldCheck,
     tone: "bg-violet-50 text-violet-600",
-    title: "Người bán đang hoạt động",
+    title: "Người Bán đang hoạt động",
     detail: "Kiểm tra trạng thái mã số thuế",
     position: "-right-4 top-6",
     wide: "lg:right-auto lg:top-0 lg:left-[26%]",
@@ -48,7 +48,7 @@ const CARDS: FloatingCard[] = [
     title: "Hóa đơn gốc hàng loạt",
     detail: "Hóa đơn mua vào và bán ra",
     position: "-left-4 bottom-6",
-    wide: "lg:-left-6 lg:bottom-auto lg:top-[290px]",
+    wide: "lg:-left-6 lg:bottom-auto lg:top-[375px]",
     fromX: 340,
     fromY: -30,
     delay: 1200,
@@ -59,7 +59,7 @@ const CARDS: FloatingCard[] = [
     title: "Bảng kê chi tiết",
     detail: "Hóa đơn hàng hóa, dịch vụ",
     position: "-right-4 -bottom-6",
-    wide: "lg:right-auto lg:bottom-28 lg:left-[30%]",
+    wide: "lg:right-auto lg:bottom-10 lg:left-[30%]",
     fromX: 135,
     fromY: -150,
     delay: 2400,
@@ -103,7 +103,7 @@ export function HeroVisual({ shot }: { shot: Screenshot }) {
         <div
           key={c.title}
           aria-hidden
-          className={`anim-fly-out absolute z-20 hidden sm:block ${c.position} ${c.wide}`}
+          className={`anim-fly-out absolute z-20 hidden lg:block ${c.position} ${c.wide}`}
           style={
             {
               "--from-x": `${c.fromX}px`,

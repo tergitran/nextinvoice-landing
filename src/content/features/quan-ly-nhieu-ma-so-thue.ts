@@ -16,9 +16,9 @@ export const quanLyNhieuMaSoThue: FeaturePage = {
   heroImage: shot("tax-accounts", "Danh sách mã số thuế với trạng thái kết nối Cổng Thuế"),
   blocks: [
     {
-      title: "Thêm mã số thuế, không giới hạn số lượng",
+      title: "Kết nối mã số thuế theo gói đang dùng",
       paragraphs: [
-        "Mỗi mã số thuế được kết nối bằng tài khoản tra cứu riêng của doanh nghiệp trên Cổng Thuế. Tên doanh nghiệp được lấy từ hồ sơ trên Cổng Thuế khi kết nối.",
+        "Số mã số thuế tối đa tùy theo gói. Mỗi mã số thuế được kết nối bằng tài khoản tra cứu riêng của doanh nghiệp trên Cổng Thuế. Tên doanh nghiệp được lấy từ hồ sơ trên Cổng Thuế khi kết nối.",
         "Dữ liệu của bạn tách biệt với người dùng khác. Nếu cùng một mã số thuế được thêm ở tài khoản Fintra khác, hai bên không thấy dữ liệu của nhau.",
       ],
     },
@@ -44,14 +44,15 @@ export const quanLyNhieuMaSoThue: FeaturePage = {
     },
     {
       title: "Đính kèm chứng từ và quản lý dung lượng lưu trữ",
+      image: shot("storage", "Hạn mức hóa đơn và dung lượng đã dùng cho XML, PDF và tệp đính kèm"),
       paragraphs: [
-        "Mỗi hóa đơn có thể đính kèm thêm tệp chứng từ (PDF, hình ảnh) và xem trước trực tiếp trên trình duyệt. Trong trang Lưu trữ, bạn theo dõi dung lượng đã dùng cho XML, PDF gốc và tệp đính kèm theo từng mã số thuế, đồng thời dọn dẹp các file đệm khi cần.",
+        "Mỗi hóa đơn có thể đính kèm thêm tệp chứng từ (PDF, hình ảnh) và xem trước trực tiếp trên trình duyệt. Trong mục Gói và dung lượng, bạn theo dõi dung lượng đã dùng cho XML, PDF gốc và tệp đính kèm theo từng mã số thuế, đồng thời dọn dẹp các file đệm khi cần.",
       ],
     },
     {
       title: "Một ví hạn mức cho mọi mã số thuế",
       paragraphs: [
-        "Hạn mức hóa đơn nằm ở cấp tài khoản, không chia theo từng mã số thuế. Mỗi hóa đơn được lưu lần đầu trừ 1 hạn mức, bất kể thuộc doanh nghiệp nào. Số dư hạn mức hiển thị ngay trên thanh bên và màn hình tổng quan; ngoài ra hệ thống hỗ trợ gói không giới hạn số hóa đơn theo trần dung lượng lưu trữ.",
+        "Với gói hạn mức, các doanh nghiệp dùng chung một số dư. Mỗi hóa đơn mới lưu lần đầu trừ một lượt. Với gói theo năm, bạn có thể đồng bộ không giới hạn số hóa đơn trong thời hạn gói, theo số mã số thuế và dung lượng được cấp.",
       ],
     },
   ],

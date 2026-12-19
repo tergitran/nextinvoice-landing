@@ -14,6 +14,8 @@ import { buttonClass } from "./button-styles";
 
 type MenuKey = "product" | "solutions" | "tools" | "support";
 
+const navItemClass = "flex h-full items-center gap-1 whitespace-nowrap border-b-2 border-transparent px-3 text-[15px] font-medium text-slate-700 transition-colors hover:text-blue-700 hover:border-blue-600 focus-visible:text-blue-700";
+
 const SOLUTION_NAV: NavItem[] = SOLUTIONS.map((s) => ({ href: solutionHref(s.slug), label: s.navLabel, description: s.navDescription }));
 const DROPDOWNS: { key: Exclude<MenuKey, "product">; label: string; items: NavItem[] }[] = [
   { key: "solutions", label: "Giải pháp", items: SOLUTION_NAV },
@@ -113,6 +115,11 @@ export function SiteHeader() {
               )}
             </li>
           ))}
+          <li className="h-full" onPointerEnter={closeNow}>
+            <Link href="/bang-gia" onClick={() => setOpen(null)} className={navItemClass}>
+              Bảng giá
+            </Link>
+          </li>
         </ul>
 
         <div className="ml-auto hidden items-center gap-3 xl:flex" onPointerEnter={closeNow}>
@@ -137,7 +144,7 @@ export function SiteHeader() {
         {open === "product" && <ProductPanel />}
       </nav>
 
-      {mobileOpen && <MobileMenu />}
+      {mobileOpen && <MobileMenu onNavigate={() => setMobileOpen(false)} />}
     </header>
   );
 }
@@ -178,10 +185,7 @@ function MenuTrigger({ label, active, onClick }: { label: string; active: boolea
       type="button"
       aria-expanded={active}
       onClick={onClick}
-      className={cn(
-        "flex h-full items-center gap-1 whitespace-nowrap border-b-2 px-3 text-[15px] font-medium transition-colors",
-        active ? "border-blue-600 text-blue-700" : "border-transparent text-slate-700 hover:text-blue-700",
-      )}
+      className={cn(navItemClass, active && "border-blue-600 text-blue-700")}
     >
       {label}
       <ChevronDown className={cn("h-4 w-4 transition-transform", active && "rotate-180")} aria-hidden />
@@ -204,12 +208,13 @@ function NavLinks({ items }: { items: NavItem[] }) {
   );
 }
 
-function MobileMenu() {
+function MobileMenu({ onNavigate }: { onNavigate: () => void }) {
   const groups: { label: string; items: { href: string; label: string }[] }[] = [
     {
       label: "Sản phẩm",
       items: [
         ...FEATURES.map((f) => ({ href: featureHref(f.slug), label: f.navLabel })),
+        { href: "/bang-gia", label: "Bảng giá" },
         { href: "/tien-ich-chrome", label: chromeExtension.navLabel },
       ],
     },
@@ -223,7 +228,7 @@ function MobileMenu() {
           <ul className="mt-2">
             {g.items.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="block py-2.5 text-[15px] font-medium text-slate-800">
+                <Link href={item.href} onClick={onNavigate} className="block py-2.5 text-[15px] font-medium text-slate-800">
                   {item.label}
                 </Link>
               </li>

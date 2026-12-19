@@ -24,15 +24,15 @@ export default function HomePage() {
         <section className="overflow-x-clip bg-soft-hero">
           <Container className="grid items-center gap-14 py-16 lg:grid-cols-[1fr_1.15fr] lg:pb-0 lg:pt-10">
             <div className="anim-fade-up lg:pb-16">
-              <h1 className="text-[34px] font-semibold leading-[1.2] tracking-tight text-slate-900 sm:text-[42px]">{HOME.heading}</h1>
+              <h1 className="text-balance text-[34px] font-semibold leading-[1.2] tracking-tight text-slate-900 sm:text-[42px]">{HOME.heading}</h1>
               <p className="mt-5 text-[18px] leading-relaxed text-slate-600">{HOME.lead}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <PrimaryCta />
                 <Link
-                  href={featureHref("dong-bo-hoa-don")}
+                  href="/bang-gia"
                   className={buttonClass("secondary")}
                 >
-                  Xem cách đồng bộ
+                  Xem bảng giá
                 </Link>
               </div>
               <ul className="mt-8 space-y-2.5">
@@ -113,7 +113,7 @@ export default function HomePage() {
           </Container>
         </section>
 
-        <section className="bg-soft-section py-20">
+        <section className="py-20">
           <Container>
             <SectionHeading title={HOME.toolsTitle} lead={HOME.toolsLead} />
             <ul className="mt-10 grid gap-4 md:grid-cols-3">

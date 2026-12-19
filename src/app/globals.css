@@ -145,8 +145,25 @@ body {
   to { opacity: 1; transform: none; }
 }
 
+@keyframes announcement-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+.announcement-text {
+  padding-inline: 1rem;
+  text-align: center;
+}
+
 /* Motion only for people who have not asked to reduce it. Scroll reveal also needs scripts, so content never stays hidden. */
 @media (prefers-reduced-motion: no-preference) {
+  .announcement-text {
+    width: max-content;
+    padding-left: 100%;
+    white-space: nowrap;
+    animation: announcement-scroll 26s linear -5s infinite;
+  }
+
   .anim-fade-up {
     animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
     animation-delay: var(--delay, 0ms);

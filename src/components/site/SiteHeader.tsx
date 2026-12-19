@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { Logo } from "@/components/ui/logo";
+import { AnnouncementBanner } from "./AnnouncementBanner";
 import { chromeExtension } from "@/content/chrome-extension";
 import { FEATURES, featureHref } from "@/content/features";
 import { SOLUTIONS, solutionHref } from "@/content/solutions";
@@ -24,6 +25,15 @@ const DROPDOWNS: { key: Exclude<MenuKey, "product">; label: string; items: NavIt
 ];
 
 export function SiteHeader() {
+  return (
+    <>
+      <SiteNavigation />
+      <AnnouncementBanner />
+    </>
+  );
+}
+
+function SiteNavigation() {
   const pathname = usePathname();
   const [open, setOpen] = useState<MenuKey | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);

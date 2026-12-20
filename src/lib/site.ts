@@ -1,6 +1,6 @@
 import { APP_URL, LOGIN_URL, REGISTER_URL } from "@/lib/constants";
 
-export const SITE_URL = "https://nextinvoice.pro.vn";
+export const SITE_URL = "https://fintra.vn";
 
 /**
  * Contact details shown in the footer and contact buttons.

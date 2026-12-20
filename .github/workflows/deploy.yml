@@ -57,8 +57,8 @@ jobs:
           build-args: |-
             SOURCE_REVISION=${{ github.sha }}
             SOURCE_URL=https://github.com/${{ github.repository }}
-            NEXT_PUBLIC_APP_URL=${{ vars.PUBLIC_APP_URL || 'https://app.nextinvoice.pro.vn' }}
-            NEXT_PUBLIC_API_URL=${{ vars.PUBLIC_API_URL || 'https://api.nextinvoice.pro.vn/api' }}
+            NEXT_PUBLIC_APP_URL=${{ vars.PUBLIC_APP_URL || 'https://app.fintra.vn' }}
+            NEXT_PUBLIC_API_URL=${{ vars.PUBLIC_API_URL || 'https://api.fintra.vn/api' }}
           cache-from: type=gha,scope=landing
           cache-to: type=gha,mode=max,scope=landing
           provenance: false

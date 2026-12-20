@@ -5,14 +5,14 @@ import { shot } from "../screens";
 export const kiemTraMaSoThue: FeaturePage = {
   slug: "kiem-tra-ma-so-thue",
   icon: ShieldCheck,
-  navLabel: "Kiểm tra MST người bán",
-  navDescription: "Tra trạng thái hoạt động của nhiều nhà cung cấp trong một lần",
-  metaTitle: "Kiểm tra trạng thái mã số thuế nhà cung cấp hàng loạt",
+  navLabel: "Kiểm tra MST & rủi ro",
+  navDescription: "Tra trạng thái hoạt động nhiều nhà cung cấp và kiểm tra rủi ro hóa đơn",
+  metaTitle: "Kiểm tra trạng thái mã số thuế và rủi ro hóa đơn",
   metaDescription:
-    "Dán danh sách mã số thuế nhà cung cấp, tra trạng thái hoạt động, cơ quan thuế quản lý, địa chỉ trụ sở trong một lần và xuất kết quả ra Excel.",
-  heading: "Kiểm tra trạng thái mã số thuế của nhà cung cấp, hàng loạt",
+    "Dán danh sách mã số thuế nhà cung cấp để tra trạng thái hoạt động hàng loạt ra Excel, và kiểm tra rủi ro hóa đơn về chữ ký số, trạng thái người nộp thuế và đối chiếu Cổng Thuế.",
+  heading: "Kiểm tra mã số thuế nhà cung cấp hàng loạt và rà soát rủi ro hóa đơn",
   lead:
-    "Dán danh sách mã số thuế người bán, tra trạng thái hoạt động của tất cả trong một lần và xuất kết quả ra Excel để rà soát trước khi kê khai.",
+    "Dán danh sách mã số thuế người bán để tra trạng thái hoạt động của tất cả trong một lần ra Excel, hoặc kiểm tra rủi ro từng hóa đơn ngay trên dữ liệu đã đồng bộ và từ file XML.",
   heroImage: shot("tax-status", "Bảng kết quả tra cứu trạng thái mã số thuế nhà cung cấp"),
   blocks: [
     {
@@ -40,6 +40,17 @@ export const kiemTraMaSoThue: FeaturePage = {
         "Người đại diện",
         "Số điện thoại",
         "Thời gian cập nhật của nguồn dữ liệu",
+      ],
+    },
+    {
+      title: "Kiểm tra rủi ro hóa đơn và chữ ký số",
+      paragraphs: [
+        "Trên từng hóa đơn đã đồng bộ hoặc khi tải lên file XML trong Kho tiện ích, Fintra đối chiếu dữ liệu hóa đơn với thông tin trên Cổng Thuế, kiểm tra tính toàn vẹn chữ ký số trong XML và trạng thái hoạt động của người bán tại cơ quan thuế.",
+      ],
+      points: [
+        "Kiểm tra chữ ký số điện tử trong file XML gốc",
+        "Đối chiếu thông tin Người Mua, Người Bán và giá trị hóa đơn với dữ liệu Cổng Thuế",
+        "Cảnh báo trạng thái người nộp thuế ngừng hoạt động hoặc có dấu hiệu rủi ro",
       ],
     },
     {

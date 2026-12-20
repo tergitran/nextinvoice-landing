@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # ==========================================
-# Next Invoice Landing Page — Production Dockerfile
+# Fintra Landing Page — Production Dockerfile
 # Multi-stage build with Next.js Standalone
 # ==========================================
 

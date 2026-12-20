@@ -22,7 +22,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <SiteHeader />
       <main>
-        <section className="border-b border-slate-200 bg-soft-hero print:hidden">
+        <section className="bg-soft-hero print:hidden">
           <Container className="py-10 lg:py-12">
             <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
               <Link href="/" className="hover:text-blue-700">Trang chủ</Link>
@@ -38,7 +38,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
           <Container className="print:max-w-none print:p-0">{tool}</Container>
         </section>
 
-        <section className="border-t border-slate-200 bg-slate-50 py-16 print:hidden">
+        <section className="bg-soft-section py-16 print:hidden">
           <Container className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="text-[24px] font-semibold text-slate-900">Cách dùng</h2>
@@ -66,7 +66,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
                 </ul>
               </div>
               <div className="rounded-xl border border-slate-200 bg-white p-6">
-                <h2 className="text-[18px] font-semibold text-slate-900">Trong tài khoản Next Invoice</h2>
+                <h2 className="text-[18px] font-semibold text-slate-900">Trong tài khoản Fintra</h2>
                 <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{feature.body}</p>
                 <Link href={feature.href} className="mt-3 inline-block text-[15px] font-semibold text-blue-700 hover:underline">
                   Xem tính năng {feature.label}
@@ -79,7 +79,7 @@ export function ToolPage({ title, lead, jsonLd, tool, steps, notes, feature }: P
         <div className="print:hidden">
           <CtaBand
             title="Cần làm việc này với nhiều hóa đơn mỗi kỳ?"
-            lead="Next Invoice tự đồng bộ hóa đơn từ Cổng Thuế, lưu XML, tải PDF gốc và xuất bảng kê cho mọi mã số thuế bạn quản lý."
+            lead="Fintra tự đồng bộ hóa đơn từ Cổng Thuế, lưu XML, tải PDF gốc và xuất bảng kê cho mọi mã số thuế bạn quản lý."
           />
         </div>
       </main>

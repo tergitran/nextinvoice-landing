@@ -35,7 +35,7 @@ export default async function SolutionRoute({ params }: Props) {
     <>
       <SiteHeader />
       <main>
-        <section className="border-b border-slate-200 bg-soft-hero">
+        <section className="bg-soft-hero">
           <Container className="py-12 lg:py-16">
             <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
               <Link href="/" className="hover:text-blue-700">Trang chủ</Link>
@@ -79,7 +79,7 @@ export default async function SolutionRoute({ params }: Props) {
           </Container>
         </section>
 
-        <section className="border-t border-slate-200 bg-slate-50 py-16 lg:py-20">
+        <section className="bg-soft-section py-16 lg:py-20">
           <Container>
             <SectionHeading title={page.workflowTitle} />
             <ol className="mt-10 divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white">

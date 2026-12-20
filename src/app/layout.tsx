@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { SITE_URL } from "@/lib/site";
-import { RevealObserver } from "@/components/site/RevealObserver";
+import { ContactLinks } from "@/components/site/ContactLinks";
 import "./globals.css";
 
 const inter = Inter({
@@ -12,21 +12,21 @@ const inter = Inter({
 });
 
 const DEFAULT_DESCRIPTION =
-  "Next Invoice lấy hóa đơn mua vào, bán ra từ Cổng hóa đơn điện tử của Tổng cục Thuế, kèm chi tiết hàng hóa và file XML gốc. Xuất bảng kê Excel, tải PDF gốc, kiểm tra mã số thuế nhà cung cấp.";
+  "Fintra lấy hóa đơn mua vào, bán ra từ Cổng hóa đơn điện tử của Tổng cục Thuế, kèm chi tiết hàng hóa và file XML gốc. Xuất bảng kê Excel, tải PDF gốc, kiểm tra mã số thuế nhà cung cấp.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Next Invoice: Đồng bộ và quản lý hóa đơn điện tử từ Cổng Thuế",
-    template: "%s | Next Invoice",
+    default: "Fintra: Đồng bộ và quản lý hóa đơn điện tử từ Cổng Thuế",
+    template: "%s | Fintra",
   },
   description: DEFAULT_DESCRIPTION,
   robots: { index: true, follow: true },
   openGraph: {
-    siteName: "Next Invoice",
+    siteName: "Fintra",
     locale: "vi_VN",
     type: "website",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Next Invoice" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Fintra" }],
   },
   twitter: { card: "summary_large_image", images: ["/og-image.png"] },
   icons: {
@@ -48,13 +48,13 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
-    name: "Next Invoice",
+    name: "Fintra",
     url: SITE_URL,
   },
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Next Invoice",
+    name: "Fintra",
     url: SITE_URL,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
@@ -70,7 +70,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-screen bg-white font-sans text-slate-900 selection:bg-blue-600 selection:text-white">
         {children}
-        <RevealObserver />
+        <ContactLinks />
       </body>
     </html>
   );

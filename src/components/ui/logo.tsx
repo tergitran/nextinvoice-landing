@@ -15,7 +15,7 @@ export interface LogoProps extends React.HTMLAttributes<HTMLDivElement> {
   iconOnly?: boolean;
   /** Tùy chỉnh class cho icon SVG */
   iconClassName?: string;
-  /** Tùy chỉnh class cho chữ 'fintra' */
+  /** Tùy chỉnh class cho chữ 'Fintra' */
   textClassName?: string;
   /** Biến thể hiển thị trên nền tối hoặc nền sáng */
   theme?: "default" | "dark";
@@ -86,13 +86,13 @@ export function Logo({
         <span
           className={cn(
             wordmarkFont.className,
-            "font-bold leading-none tracking-[-0.04em] whitespace-nowrap",
+            "font-bold leading-none tracking-[-0.03em] whitespace-nowrap",
             theme === "dark" ? "text-white" : "text-[#12123A]",
             currentSize.text,
             textClassName,
           )}
         >
-          fintra
+          Fintra
         </span>
       )}
     </div>

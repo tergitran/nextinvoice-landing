@@ -232,6 +232,14 @@ function MobileMenu({ onNavigate }: { onNavigate: () => void }) {
   ];
   return (
     <div className="max-h-[calc(100vh-4rem)] overflow-y-auto bg-white px-4 pb-6 xl:hidden">
+      <div className="grid grid-cols-[1fr_auto] gap-3 pt-2 min-[390px]:grid-cols-2">
+        <a href={ACCOUNT_LINKS.login} className={buttonClass("outline", "lg", "px-3")}>
+          Đăng nhập
+        </a>
+        <a href={ACCOUNT_LINKS.register} className={buttonClass("primary", "lg", "px-3")}>
+          Dùng thử miễn phí
+        </a>
+      </div>
       {groups.map((g) => (
         <div key={g.label}>
           <p className="pt-5 text-xs font-semibold uppercase tracking-wide text-slate-500">{g.label}</p>
@@ -246,14 +254,6 @@ function MobileMenu({ onNavigate }: { onNavigate: () => void }) {
           </ul>
         </div>
       ))}
-      <div className="mt-6 grid grid-cols-2 gap-3">
-        <a href={ACCOUNT_LINKS.login} className={buttonClass("outline", "lg")}>
-          Đăng nhập
-        </a>
-        <a href={ACCOUNT_LINKS.register} className={buttonClass("primary", "lg")}>
-          Dùng thử miễn phí
-        </a>
-      </div>
     </div>
   );
 }

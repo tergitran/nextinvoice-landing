@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { SITE_URL } from "@/lib/site";
+import { shareMetadata } from "@/lib/share-metadata";
 import { ContactLinks } from "@/components/site/ContactLinks";
 import "./globals.css";
 
@@ -22,13 +23,7 @@ export const metadata: Metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   robots: { index: true, follow: true },
-  openGraph: {
-    siteName: "Fintra",
-    locale: "vi_VN",
-    type: "website",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Fintra" }],
-  },
-  twitter: { card: "summary_large_image", images: ["/og-image.png"] },
+  ...shareMetadata,
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "32x32" },

@@ -8,12 +8,20 @@ import { Container, CtaBand, PrimaryCta, SectionHeading, reveal } from "@/compon
 import { FEATURES, featureHref } from "@/content/features";
 import { HOME } from "@/content/home";
 import { TOOL_NAV } from "@/lib/site";
+import { shareMetadata } from "@/lib/share-metadata";
 import { buttonClass } from "@/components/site/button-styles";
+
+const shareCopy = {
+  title: "Fintra – Đồng bộ và quản lý hóa đơn điện tử",
+  description: "Đồng bộ hóa đơn mua vào, bán ra từ Cổng Thuế. Tải XML, PDF gốc và xuất bảng kê Excel.",
+};
 
 export const metadata: Metadata = {
   title: { absolute: HOME.metaTitle },
   description: HOME.metaDescription,
   alternates: { canonical: "/" },
+  openGraph: { ...shareMetadata.openGraph, ...shareCopy, url: "/" },
+  twitter: { ...shareMetadata.twitter, ...shareCopy },
 };
 
 export default function HomePage() {
